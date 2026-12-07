@@ -1,10 +1,10 @@
 {
   "summary": {
-    "total_services": 485,
-    "services_without_tagging_api": 125,
-    "services_with_tagging_api": 360,
-    "mixed_services": 121,
-    "total_untaggable_resources": 530,
+    "total_services": 492,
+    "services_without_tagging_api": 126,
+    "services_with_tagging_api": 366,
+    "mixed_services": 124,
+    "total_untaggable_resources": 539,
     "conditionally_taggable_resource_types": 7
   },
   "untaggable_resources": [
@@ -19,17 +19,42 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "backend",
-      "service": "AWS Amplify Admin (amplifybackend)",
+      "resource": "virtualgateway",
+      "service": "AWS App Mesh Preview (appmesh-preview)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "route",
+      "service": "AWS App Mesh Preview (appmesh-preview)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "gatewayroute",
+      "service": "AWS App Mesh Preview (appmesh-preview)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "virtualrouter",
+      "service": "AWS App Mesh Preview (appmesh-preview)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "mesh",
+      "service": "AWS App Mesh Preview (appmesh-preview)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "virtualservice",
+      "service": "AWS App Mesh Preview (appmesh-preview)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "virtualnode",
+      "service": "AWS App Mesh Preview (appmesh-preview)",
       "reason": "service_no_tagging_api"
     },
     {
       "resource": "token",
-      "service": "AWS Amplify Admin (amplifybackend)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "environment",
       "service": "AWS Amplify Admin (amplifybackend)",
       "reason": "service_no_tagging_api"
     },
@@ -39,12 +64,12 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "config",
+      "resource": "auth",
       "service": "AWS Amplify Admin (amplifybackend)",
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "storage",
+      "resource": "backend",
       "service": "AWS Amplify Admin (amplifybackend)",
       "reason": "service_no_tagging_api"
     },
@@ -54,12 +79,22 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "created-backend",
+      "resource": "config",
       "service": "AWS Amplify Admin (amplifybackend)",
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "auth",
+      "resource": "environment",
+      "service": "AWS Amplify Admin (amplifybackend)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "storage",
+      "service": "AWS Amplify Admin (amplifybackend)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "created-backend",
       "service": "AWS Amplify Admin (amplifybackend)",
       "reason": "service_no_tagging_api"
     },
@@ -79,41 +114,6 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "virtualservice",
-      "service": "AWS App Mesh Preview (appmesh-preview)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "mesh",
-      "service": "AWS App Mesh Preview (appmesh-preview)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "virtualgateway",
-      "service": "AWS App Mesh Preview (appmesh-preview)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "virtualnode",
-      "service": "AWS App Mesh Preview (appmesh-preview)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "virtualrouter",
-      "service": "AWS App Mesh Preview (appmesh-preview)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "route",
-      "service": "AWS App Mesh Preview (appmesh-preview)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "gatewayroute",
-      "service": "AWS App Mesh Preview (appmesh-preview)",
-      "reason": "service_no_tagging_api"
-    },
-    {
       "resource": "environment",
       "service": "AWS CloudShell (cloudshell)",
       "reason": "service_no_tagging_api"
@@ -129,73 +129,18 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "control",
-      "service": "AWS Control Catalog (controlcatalog)",
-      "reason": "service_no_tagging_api"
-    },
-    {
       "resource": "common-control",
       "service": "AWS Control Catalog (controlcatalog)",
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "code-findings",
-      "service": "AWS Continuum (continuum)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "collectors",
-      "service": "AWS Continuum (continuum)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "environments",
-      "service": "AWS Continuum (continuum)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "code-scans",
-      "service": "AWS Continuum (continuum)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "integrations",
-      "service": "AWS Continuum (continuum)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "code-issues",
-      "service": "AWS Continuum (continuum)",
+      "resource": "control",
+      "service": "AWS Control Catalog (controlcatalog)",
       "reason": "service_no_tagging_api"
     },
     {
       "resource": "quote",
       "service": "AWS Elemental Appliances and Software (elemental-appliances-software)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "integration",
-      "service": "AWS FinOps Agent (finops-agent)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "automation",
-      "service": "AWS FinOps Agent (finops-agent)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "connection",
-      "service": "AWS FinOps Agent (finops-agent)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "document",
-      "service": "AWS FinOps Agent (finops-agent)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "agentspace",
-      "service": "AWS FinOps Agent (finops-agent)",
       "reason": "service_no_tagging_api"
     },
     {
@@ -219,22 +164,12 @@
       "reason": "service_no_tagging_api"
     },
     {
+      "resource": "allusers",
+      "service": "AWS Identity Store (identitystore)",
+      "reason": "service_no_tagging_api"
+    },
+    {
       "resource": "group",
-      "service": "AWS Identity Store (identitystore)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "allgroups",
-      "service": "AWS Identity Store (identitystore)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "groupmembership",
-      "service": "AWS Identity Store (identitystore)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "identitystore",
       "service": "AWS Identity Store (identitystore)",
       "reason": "service_no_tagging_api"
     },
@@ -244,7 +179,17 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "allusers",
+      "resource": "allgroups",
+      "service": "AWS Identity Store (identitystore)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "identitystore",
+      "service": "AWS Identity Store (identitystore)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "groupmembership",
       "service": "AWS Identity Store (identitystore)",
       "reason": "service_no_tagging_api"
     },
@@ -269,7 +214,12 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "permission",
+      "resource": "conversation",
+      "service": "AWS IQ (iq)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "paymentrequest",
       "service": "AWS IQ (iq)",
       "reason": "service_no_tagging_api"
     },
@@ -284,32 +234,7 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "proposal",
-      "service": "AWS IQ (iq)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "paymentschedule",
-      "service": "AWS IQ (iq)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "company",
-      "service": "AWS IQ (iq)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "buyer",
-      "service": "AWS IQ (iq)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "listing",
-      "service": "AWS IQ (iq)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "conversation",
+      "resource": "request",
       "service": "AWS IQ (iq)",
       "reason": "service_no_tagging_api"
     },
@@ -319,23 +244,68 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "paymentrequest",
-      "service": "AWS IQ (iq)",
-      "reason": "service_no_tagging_api"
-    },
-    {
       "resource": "call",
       "service": "AWS IQ (iq)",
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "request",
+      "resource": "company",
+      "service": "AWS IQ (iq)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "permission",
+      "service": "AWS IQ (iq)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "buyer",
+      "service": "AWS IQ (iq)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "proposal",
+      "service": "AWS IQ (iq)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "listing",
+      "service": "AWS IQ (iq)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "paymentschedule",
       "service": "AWS IQ (iq)",
       "reason": "service_no_tagging_api"
     },
     {
       "resource": "agreement",
       "service": "AWS Migration Acceleration Program Credits (mapcredits)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "automation",
+      "service": "AWS Ops Agent for FinOps (finops-agent)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "agentspace",
+      "service": "AWS Ops Agent for FinOps (finops-agent)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "integration",
+      "service": "AWS Ops Agent for FinOps (finops-agent)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "document",
+      "service": "AWS Ops Agent for FinOps (finops-agent)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "connection",
+      "service": "AWS Ops Agent for FinOps (finops-agent)",
       "reason": "service_no_tagging_api"
     },
     {
@@ -359,6 +329,11 @@
       "reason": "service_no_tagging_api"
     },
     {
+      "resource": "oauth2-resource-service-principal",
+      "service": "AWS Signin (signin)",
+      "reason": "service_no_tagging_api"
+    },
+    {
       "resource": "oauth2-public-client-localhost",
       "service": "AWS Signin (signin)",
       "reason": "service_no_tagging_api"
@@ -374,13 +349,13 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "oauth2-resource-service-principal",
+      "resource": "oauth2-public-client-registration",
       "service": "AWS Signin (signin)",
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "oauth2-public-client-registration",
-      "service": "AWS Signin (signin)",
+      "resource": "benefit-redemption",
+      "service": "AWS Startups (startups)",
       "reason": "service_no_tagging_api"
     },
     {
@@ -394,27 +369,12 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "allpurchaseoptions",
-      "service": "AWS Marketplace Discovery (aws-marketplace)",
-      "reason": "service_no_tagging_api"
-    },
-    {
       "resource": "alllistings",
       "service": "AWS Marketplace Discovery (aws-marketplace)",
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "listing",
-      "service": "AWS Marketplace Discovery (aws-marketplace)",
-      "reason": "service_no_tagging_api"
-    },
-    {
       "resource": "offer",
-      "service": "AWS Marketplace Discovery (aws-marketplace)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "product",
       "service": "AWS Marketplace Discovery (aws-marketplace)",
       "reason": "service_no_tagging_api"
     },
@@ -425,6 +385,21 @@
     },
     {
       "resource": "offerset",
+      "service": "AWS Marketplace Discovery (aws-marketplace)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "product",
+      "service": "AWS Marketplace Discovery (aws-marketplace)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "allpurchaseoptions",
+      "service": "AWS Marketplace Discovery (aws-marketplace)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "listing",
       "service": "AWS Marketplace Discovery (aws-marketplace)",
       "reason": "service_no_tagging_api"
     },
@@ -454,7 +429,7 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "identitypool",
+      "resource": "identity",
       "service": "Amazon Cognito Sync (cognito-sync)",
       "reason": "service_no_tagging_api"
     },
@@ -464,7 +439,7 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "identity",
+      "resource": "identitypool",
       "service": "Amazon Cognito Sync (cognito-sync)",
       "reason": "service_no_tagging_api"
     },
@@ -474,12 +449,12 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "job",
+      "resource": "preset",
       "service": "Amazon Elastic Transcoder (elastictranscoder)",
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "preset",
+      "resource": "job",
       "service": "Amazon Elastic Transcoder (elastictranscoder)",
       "reason": "service_no_tagging_api"
     },
@@ -514,11 +489,6 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "database",
-      "service": "Amazon Neptune (neptune-db)",
-      "reason": "service_no_tagging_api"
-    },
-    {
       "resource": "workflow-run",
       "service": "Amazon Nova Act (nova-act)",
       "reason": "service_no_tagging_api"
@@ -526,6 +496,11 @@
     {
       "resource": "workflow-definition",
       "service": "Amazon Nova Act (nova-act)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "database",
+      "service": "Amazon Neptune (neptune-db)",
       "reason": "service_no_tagging_api"
     },
     {
@@ -549,12 +524,7 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "object",
-      "service": "Amazon S3 on Outposts (s3-outposts)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "bucket",
+      "resource": "accesspoint",
       "service": "Amazon S3 on Outposts (s3-outposts)",
       "reason": "service_no_tagging_api"
     },
@@ -564,7 +534,12 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "accesspoint",
+      "resource": "object",
+      "service": "Amazon S3 on Outposts (s3-outposts)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "bucket",
       "service": "Amazon S3 on Outposts (s3-outposts)",
       "reason": "service_no_tagging_api"
     },
@@ -584,22 +559,22 @@
       "reason": "service_no_tagging_api"
     },
     {
-      "resource": "configuration-set",
-      "service": "Amazon SES (ses)",
-      "reason": "service_no_tagging_api"
-    },
-    {
-      "resource": "template",
-      "service": "Amazon SES (ses)",
-      "reason": "service_no_tagging_api"
-    },
-    {
       "resource": "custom-verification-email-template",
       "service": "Amazon SES (ses)",
       "reason": "service_no_tagging_api"
     },
     {
       "resource": "identity",
+      "service": "Amazon SES (ses)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "configuration-set",
+      "service": "Amazon SES (ses)",
+      "reason": "service_no_tagging_api"
+    },
+    {
+      "resource": "template",
       "service": "Amazon SES (ses)",
       "reason": "service_no_tagging_api"
     },
@@ -624,8 +599,8 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "report",
-      "service": "AWS Artifact (artifact)",
+      "resource": "hostedconfigurationversion",
+      "service": "AWS AppConfig (appconfig)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -639,27 +614,12 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "hostedconfigurationversion",
-      "service": "AWS AppConfig (appconfig)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "assessmentcontrolset",
-      "service": "AWS Audit Manager (auditmanager)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "function",
-      "service": "AWS AppSync (appsync)",
+      "resource": "report",
+      "service": "AWS Artifact (artifact)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
       "resource": "field",
-      "service": "AWS AppSync (appsync)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "type",
       "service": "AWS AppSync (appsync)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -669,13 +629,28 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "datasource",
+      "service": "AWS AppSync (appsync)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "type",
+      "service": "AWS AppSync (appsync)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "function",
+      "service": "AWS AppSync (appsync)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "sourceapiassociation",
       "service": "AWS AppSync (appsync)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "datasource",
-      "service": "AWS AppSync (appsync)",
+      "resource": "assessmentcontrolset",
+      "service": "AWS Audit Manager (auditmanager)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -704,12 +679,12 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "type",
+      "resource": "resourcescan",
       "service": "AWS CloudFormation (cloudformation)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "resourcescan",
+      "resource": "type",
       "service": "AWS CloudFormation (cloudformation)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -729,11 +704,6 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "build-batch",
-      "service": "AWS CodeBuild (codebuild)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
       "resource": "build",
       "service": "AWS CodeBuild (codebuild)",
       "reason": "resource_not_in_tag_action_scope"
@@ -741,6 +711,51 @@
     {
       "resource": "sandbox",
       "service": "AWS CodeBuild (codebuild)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "build-batch",
+      "service": "AWS CodeBuild (codebuild)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "collectors",
+      "service": "AWS Continuum (continuum)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "supply-chain-managed-policy",
+      "service": "AWS Continuum (continuum)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "code-findings",
+      "service": "AWS Continuum (continuum)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "integrations",
+      "service": "AWS Continuum (continuum)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "code-scans",
+      "service": "AWS Continuum (continuum)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "code-issues",
+      "service": "AWS Continuum (continuum)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "environments",
+      "service": "AWS Continuum (continuum)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "remediationconfiguration",
+      "service": "AWS Config (config)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -759,48 +774,18 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "entitled-assets",
+      "resource": "entitled-data-sets",
       "service": "AWS Data Exchange (dataexchange)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "entitled-data-sets",
+      "resource": "entitled-assets",
       "service": "AWS Data Exchange (dataexchange)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
       "resource": "jobs",
       "service": "AWS Data Exchange (dataexchange)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "remediationconfiguration",
-      "service": "AWS Config (config)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "associations",
-      "service": "AWS DevOps Agent Service (aidevops)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "asset",
-      "service": "AWS DevOps Agent Service (aidevops)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "access-profile",
-      "service": "AWS DevOps Agent Service (aidevops)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "trigger",
-      "service": "AWS DevOps Agent Service (aidevops)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "suite",
-      "service": "AWS Device Farm (devicefarm)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -814,7 +799,7 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "upload",
+      "resource": "artifact",
       "service": "AWS Device Farm (devicefarm)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -824,13 +809,33 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "artifact",
+      "resource": "upload",
       "service": "AWS Device Farm (devicefarm)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "solutionstack",
-      "service": "AWS Elastic Beanstalk (elasticbeanstalk)",
+      "resource": "suite",
+      "service": "AWS Device Farm (devicefarm)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "associations",
+      "service": "AWS DevOps Agent Service (aidevops)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "asset",
+      "service": "AWS DevOps Agent Service (aidevops)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "trigger",
+      "service": "AWS DevOps Agent Service (aidevops)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "access-profile",
+      "service": "AWS DevOps Agent Service (aidevops)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -839,8 +844,8 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "certificateassociation",
-      "service": "AWS Elemental MediaConvert (mediaconvert)",
+      "resource": "solutionstack",
+      "service": "AWS Elastic Beanstalk (elasticbeanstalk)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -854,6 +859,11 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "certificateassociation",
+      "service": "AWS Elemental MediaConvert (mediaconvert)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "folder",
       "service": "AWS Elemental MediaStore (mediastore)",
       "reason": "resource_not_in_tag_action_scope"
@@ -864,13 +874,28 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "prefetchschedule",
+      "service": "AWS Elemental MediaTailor (mediatailor)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "program",
       "service": "AWS Elemental MediaTailor (mediatailor)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "prefetchschedule",
-      "service": "AWS Elemental MediaTailor (mediatailor)",
+      "resource": "gateway",
+      "service": "AWS Elemental MediaConnect (mediaconnect)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "bridge",
+      "service": "AWS Elemental MediaConnect (mediaconnect)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "gatewayinstance",
+      "service": "AWS Elemental MediaConnect (mediaconnect)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -884,28 +909,8 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "bridge",
-      "service": "AWS Elemental MediaConnect (mediaconnect)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "gateway",
-      "service": "AWS Elemental MediaConnect (mediaconnect)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "gatewayinstance",
-      "service": "AWS Elemental MediaConnect (mediaconnect)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
       "resource": "safety-lever",
       "service": "AWS Fault Injection Service (fis)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "offering",
-      "service": "AWS Elemental MediaLive (medialive)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -914,7 +919,12 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "satellite",
+      "resource": "offering",
+      "service": "AWS Elemental MediaLive (medialive)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "groundstationresource",
       "service": "AWS Ground Station (groundstation)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -924,13 +934,8 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "groundstationresource",
+      "resource": "satellite",
       "service": "AWS Ground Station (groundstation)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "message",
-      "service": "AWS End User Messaging SMS and Voice V2 (sms-voice)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -939,13 +944,18 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "message",
+      "service": "AWS End User Messaging SMS and Voice V2 (sms-voice)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "environment",
       "service": "AWS Interconnect (interconnect)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "pipeline",
-      "service": "AWS IoT Analytics (iotanalytics)",
+      "resource": "taskresource",
+      "service": "AWS HealthOmics (omics)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -959,18 +969,8 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "taskresource",
-      "service": "AWS HealthOmics (omics)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "connectivityinfo",
-      "service": "AWS IoT Greengrass V2 (greengrass)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "applicationprovider",
-      "service": "AWS IAM Identity Center (sso)",
+      "resource": "pipeline",
+      "service": "AWS IoT Analytics (iotanalytics)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -979,13 +979,18 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "metadatatransferjob",
-      "service": "AWS IoT TwinMaker (iottwinmaker)",
+      "resource": "applicationprovider",
+      "service": "AWS IAM Identity Center (sso)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "certificateauthority",
-      "service": "AWS IoT Greengrass (greengrass)",
+      "resource": "connectivityinfo",
+      "service": "AWS IoT Greengrass V2 (greengrass)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "metadatatransferjob",
+      "service": "AWS IoT TwinMaker (iottwinmaker)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -994,12 +999,7 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "loggerdefinitionversion",
-      "service": "AWS IoT Greengrass (greengrass)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "groupversion",
+      "resource": "certificateauthority",
       "service": "AWS IoT Greengrass (greengrass)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1009,7 +1009,22 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "resourcedefinitionversion",
+      "service": "AWS IoT Greengrass (greengrass)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "connectivityinfo",
+      "service": "AWS IoT Greengrass (greengrass)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "connectordefinitionversion",
+      "service": "AWS IoT Greengrass (greengrass)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "loggerdefinitionversion",
       "service": "AWS IoT Greengrass (greengrass)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1019,7 +1034,12 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "resourcedefinitionversion",
+      "resource": "groupversion",
+      "service": "AWS IoT Greengrass (greengrass)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "thing",
       "service": "AWS IoT Greengrass (greengrass)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1034,22 +1054,12 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "thing",
-      "service": "AWS IoT Greengrass (greengrass)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "connectivityinfo",
-      "service": "AWS IoT Greengrass (greengrass)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
       "resource": "group",
       "service": "AWS Identity and Access Management (IAM) (iam)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "role-template",
+      "resource": "delegation-request",
       "service": "AWS Identity and Access Management (IAM) (iam)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1064,17 +1074,17 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "role-template",
+      "service": "AWS Identity and Access Management (IAM) (iam)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "sms-mfa",
       "service": "AWS Identity and Access Management (IAM) (iam)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
       "resource": "assumed-role",
-      "service": "AWS Identity and Access Management (IAM) (iam)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "delegation-request",
       "service": "AWS Identity and Access Management (IAM) (iam)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1089,12 +1099,12 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "rootcatalog",
+      "resource": "completion",
       "service": "AWS Glue (glue)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "completion",
+      "resource": "rootcatalog",
       "service": "AWS Glue (glue)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1144,7 +1154,27 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "topicfilter",
+      "service": "AWS IoT (iot)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "cert",
+      "service": "AWS IoT (iot)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "destination",
+      "service": "AWS IoT (iot)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "topic",
+      "service": "AWS IoT (iot)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "thing",
       "service": "AWS IoT (iot)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1155,26 +1185,6 @@
     },
     {
       "resource": "client",
-      "service": "AWS IoT (iot)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "topic",
-      "service": "AWS IoT (iot)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "destination",
-      "service": "AWS IoT (iot)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "topicfilter",
-      "service": "AWS IoT (iot)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "thing",
       "service": "AWS IoT (iot)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1234,6 +1244,106 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "benefit",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "opportunityfromengagementtask",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "engagement",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "solution",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "benefitallocation",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "engagement-invitation",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "resourcesnapshot",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "engagementgroup",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "engagement-from-opportunity-task",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "engagement-by-accepting-invitation-task",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "connectioninvitation",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "opportunitybulkjob",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "connectionpreferences",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "prospectingfromengagementtask",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "dataset",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "dashboard",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "socialconnection",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "customeraccountbulkjob",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "connection",
+      "service": "AWS Partner Central (partnercentral)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "test-template",
+      "service": "AWS Resilience Hub (resiliencehub)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "attack",
       "service": "AWS Shield (shield)",
       "reason": "resource_not_in_tag_action_scope"
@@ -1244,103 +1354,8 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "test-template",
-      "service": "AWS Resilience Hub (resiliencehub)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "dataset",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "connectioninvitation",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "benefitallocation",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "connectionpreferences",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "engagement-from-opportunity-task",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "opportunityfromengagementtask",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "engagement-invitation",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "benefit",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "engagementgroup",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "dashboard",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "customeraccountbulkjob",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "socialconnection",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "solution",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "prospectingfromengagementtask",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "engagement",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "engagement-by-accepting-invitation-task",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "opportunitybulkjob",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "connection",
-      "service": "AWS Partner Central (partnercentral)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "resourcesnapshot",
-      "service": "AWS Partner Central (partnercentral)",
+      "resource": "product",
+      "service": "AWS Security Hub (securityhub)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -1349,18 +1364,8 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "product",
-      "service": "AWS Security Hub (securityhub)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "express",
-      "service": "AWS Step Functions (states)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "maprun",
-      "service": "AWS Step Functions (states)",
+      "resource": "bill-of-materials-import-job",
+      "service": "AWS Supply Chain (scn)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -1374,13 +1379,13 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "bill-of-materials-import-job",
-      "service": "AWS Supply Chain (scn)",
+      "resource": "express",
+      "service": "AWS Step Functions (states)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "engagement",
-      "service": "AWS Systems Manager Incident Manager Contacts (ssm-contacts)",
+      "resource": "maprun",
+      "service": "AWS Step Functions (states)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -1394,17 +1399,22 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "engagement",
+      "service": "AWS Systems Manager Incident Manager Contacts (ssm-contacts)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "profile",
       "service": "AWS Transform (transform)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "eventrule",
+      "resource": "managednotificationconfiguration",
       "service": "AWS User Notifications (notifications)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "managednotificationconfiguration",
+      "resource": "eventrule",
       "service": "AWS User Notifications (notifications)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1424,31 +1434,6 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "contract",
-      "service": "AWS Billing (billing)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "sqlinjectionmatchset",
-      "service": "AWS WAF (waf)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "regexmatchset",
-      "service": "AWS WAF (waf)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "geomatchset",
-      "service": "AWS WAF (waf)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "xssmatchset",
-      "service": "AWS WAF (waf)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
       "resource": "ipset",
       "service": "AWS WAF (waf)",
       "reason": "resource_not_in_tag_action_scope"
@@ -1459,12 +1444,32 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "sqlinjectionmatchset",
+      "service": "AWS WAF (waf)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "xssmatchset",
+      "service": "AWS WAF (waf)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "regexmatchset",
+      "service": "AWS WAF (waf)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "sizeconstraintset",
       "service": "AWS WAF (waf)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
       "resource": "bytematchset",
+      "service": "AWS WAF (waf)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "geomatchset",
       "service": "AWS WAF (waf)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1474,12 +1479,12 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "sqlinjectionmatchset",
-      "service": "AWS WAF Regional (waf-regional)",
+      "resource": "contract",
+      "service": "AWS Billing (billing)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "regexmatchset",
+      "resource": "ipset",
       "service": "AWS WAF Regional (waf-regional)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1489,12 +1494,7 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "xssmatchset",
-      "service": "AWS WAF Regional (waf-regional)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "ipset",
+      "resource": "loadbalancer/app/",
       "service": "AWS WAF Regional (waf-regional)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1504,7 +1504,12 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "loadbalancer/app/",
+      "resource": "sqlinjectionmatchset",
+      "service": "AWS WAF Regional (waf-regional)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "xssmatchset",
       "service": "AWS WAF Regional (waf-regional)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1519,72 +1524,12 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "amplify-app",
-      "service": "AWS WAF V2 (wafv2)",
+      "resource": "regexmatchset",
+      "service": "AWS WAF Regional (waf-regional)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "agentcore-gateway",
-      "service": "AWS WAF V2 (wafv2)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "amplifygen3-app",
-      "service": "AWS WAF V2 (wafv2)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "managedruleset",
-      "service": "AWS WAF V2 (wafv2)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "verified-access-instance",
-      "service": "AWS WAF V2 (wafv2)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "userpool",
-      "service": "AWS WAF V2 (wafv2)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "appsync",
-      "service": "AWS WAF V2 (wafv2)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "apprunner",
-      "service": "AWS WAF V2 (wafv2)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "loadbalancer/app/",
-      "service": "AWS WAF V2 (wafv2)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "elb-proxy",
-      "service": "AWS WAF V2 (wafv2)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "apigateway",
-      "service": "AWS WAF V2 (wafv2)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "session",
-      "service": "AWS Systems Manager (ssm)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "managed-instance-inventory",
-      "service": "AWS Systems Manager (ssm)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "iam-role",
+      "resource": "resourcedatasync",
       "service": "AWS Systems Manager (ssm)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1594,7 +1539,12 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "automation-definition",
+      "resource": "session",
+      "service": "AWS Systems Manager (ssm)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "managed-instance-inventory",
       "service": "AWS Systems Manager (ssm)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1609,8 +1559,68 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "resourcedatasync",
+      "resource": "automation-definition",
       "service": "AWS Systems Manager (ssm)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "iam-role",
+      "service": "AWS Systems Manager (ssm)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "elb-proxy",
+      "service": "AWS WAF V2 (wafv2)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "apprunner",
+      "service": "AWS WAF V2 (wafv2)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "agentcore-gateway",
+      "service": "AWS WAF V2 (wafv2)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "loadbalancer/app/",
+      "service": "AWS WAF V2 (wafv2)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "managedruleset",
+      "service": "AWS WAF V2 (wafv2)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "userpool",
+      "service": "AWS WAF V2 (wafv2)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "verified-access-instance",
+      "service": "AWS WAF V2 (wafv2)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "amplifygen3-app",
+      "service": "AWS WAF V2 (wafv2)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "amplify-app",
+      "service": "AWS WAF V2 (wafv2)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "appsync",
+      "service": "AWS WAF V2 (wafv2)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "apigateway",
+      "service": "AWS WAF V2 (wafv2)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -1629,12 +1639,7 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "connectorprofile",
-      "service": "Amazon AppFlow (appflow)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "contact",
+      "resource": "gateway",
       "service": "Alexa for Business (a4b)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1644,27 +1649,7 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "networkprofile",
-      "service": "Alexa for Business (a4b)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "gateway",
-      "service": "Alexa for Business (a4b)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
       "resource": "addressbook",
-      "service": "Alexa for Business (a4b)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "conferenceprovider",
-      "service": "Alexa for Business (a4b)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "skillgroup",
       "service": "Alexa for Business (a4b)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1674,8 +1659,33 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "networkprofile",
+      "service": "Alexa for Business (a4b)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "conferenceprovider",
+      "service": "Alexa for Business (a4b)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "schedule",
       "service": "Alexa for Business (a4b)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "contact",
+      "service": "Alexa for Business (a4b)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "skillgroup",
+      "service": "Alexa for Business (a4b)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "connectorprofile",
+      "service": "Amazon AppFlow (appflow)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -1684,7 +1694,22 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "publishedschema",
+      "resource": "account",
+      "service": "Amazon API Gateway Management (apigateway)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "tags",
+      "service": "Amazon API Gateway Management (apigateway)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "domainnameaccessassociation",
+      "service": "Amazon API Gateway Management (apigateway)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "appliedschema",
       "service": "Amazon Cloud Directory (clouddirectory)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1694,23 +1719,8 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "appliedschema",
+      "resource": "publishedschema",
       "service": "Amazon Cloud Directory (clouddirectory)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "tags",
-      "service": "Amazon API Gateway Management (apigateway)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "account",
-      "service": "Amazon API Gateway Management (apigateway)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "domainnameaccessassociation",
-      "service": "Amazon API Gateway Management (apigateway)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -1729,12 +1739,12 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "cache-policy",
-      "service": "Amazon CloudFront (cloudfront)",
+      "resource": "codereview",
+      "service": "Amazon CodeGuru Reviewer (codeguru-reviewer)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "realtime-log-config",
+      "resource": "response-headers-policy",
       "service": "Amazon CloudFront (cloudfront)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1744,17 +1754,12 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "cache-policy",
+      "service": "Amazon CloudFront (cloudfront)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "origin-access-control",
-      "service": "Amazon CloudFront (cloudfront)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "response-headers-policy",
-      "service": "Amazon CloudFront (cloudfront)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "field-level-encryption-profile",
       "service": "Amazon CloudFront (cloudfront)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1764,18 +1769,48 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "origin-request-policy",
-      "service": "Amazon CloudFront (cloudfront)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
       "resource": "field-level-encryption-config",
       "service": "Amazon CloudFront (cloudfront)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "codereview",
-      "service": "Amazon CodeGuru Reviewer (codeguru-reviewer)",
+      "resource": "realtime-log-config",
+      "service": "Amazon CloudFront (cloudfront)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "field-level-encryption-profile",
+      "service": "Amazon CloudFront (cloudfront)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "origin-request-policy",
+      "service": "Amazon CloudFront (cloudfront)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "registry-record",
+      "service": "Amazon Bedrock Agentcore (bedrock-agentcore)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "policy",
+      "service": "Amazon Bedrock Agentcore (bedrock-agentcore)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "agent-insight-store",
+      "service": "Amazon Bedrock Agentcore (bedrock-agentcore)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "web-answer",
+      "service": "Amazon Bedrock Agentcore (bedrock-agentcore)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "code-interpreter",
+      "service": "Amazon Bedrock Agentcore (bedrock-agentcore)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -1799,31 +1834,6 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "registry-record",
-      "service": "Amazon Bedrock Agentcore (bedrock-agentcore)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "web-answer",
-      "service": "Amazon Bedrock Agentcore (bedrock-agentcore)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "policy",
-      "service": "Amazon Bedrock Agentcore (bedrock-agentcore)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "agent-insight-store",
-      "service": "Amazon Bedrock Agentcore (bedrock-agentcore)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "code-interpreter",
-      "service": "Amazon Bedrock Agentcore (bedrock-agentcore)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
       "resource": "voice-profile",
       "service": "Amazon Chime (chime)",
       "reason": "resource_not_in_tag_action_scope"
@@ -1834,22 +1844,27 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "bedrock-marketplace-model-endpoint",
-      "service": "Amazon Bedrock (bedrock)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "foundation-model",
-      "service": "Amazon Bedrock (bedrock)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
       "resource": "data-automation-profile",
       "service": "Amazon Bedrock (bedrock)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "guardrail-profile",
+      "resource": "system-tool",
+      "service": "Amazon Bedrock (bedrock)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "inference-profile",
+      "service": "Amazon Bedrock (bedrock)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "agentcore-gateway",
+      "service": "Amazon Bedrock (bedrock)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "s3-object",
       "service": "Amazon Bedrock (bedrock)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1864,7 +1879,17 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "inference-profile",
+      "resource": "agentcore-runtime",
+      "service": "Amazon Bedrock (bedrock)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "foundation-model",
+      "service": "Amazon Bedrock (bedrock)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "anthropic-self-hosted",
       "service": "Amazon Bedrock (bedrock)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1874,13 +1899,18 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "system-tool",
+      "resource": "guardrail-profile",
       "service": "Amazon Bedrock (bedrock)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "registry",
-      "service": "Amazon Elastic Container Registry Public (ecr-public)",
+      "resource": "bedrock-marketplace-model-endpoint",
+      "service": "Amazon Bedrock (bedrock)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "anthropic-encryption-configuration",
+      "service": "Amazon Bedrock (bedrock)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -1889,7 +1919,17 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "import",
+      "service": "Amazon DynamoDB (dynamodb)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "backup",
+      "service": "Amazon DynamoDB (dynamodb)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "bulk-operation",
       "service": "Amazon DynamoDB (dynamodb)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1904,27 +1944,22 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "bulk-operation",
-      "service": "Amazon DynamoDB (dynamodb)",
+      "resource": "entitled-repository",
+      "service": "Amazon Elastic Container Registry Public (ecr-public)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "import",
-      "service": "Amazon DynamoDB (dynamodb)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "lifecycleexecution",
-      "service": "Amazon EC2 Image Builder (imagebuilder)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "allworkflowbuildversions",
-      "service": "Amazon EC2 Image Builder (imagebuilder)",
+      "resource": "registry",
+      "service": "Amazon Elastic Container Registry Public (ecr-public)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
       "resource": "allcomponentbuildversions",
+      "service": "Amazon EC2 Image Builder (imagebuilder)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "lifecycleexecution",
       "service": "Amazon EC2 Image Builder (imagebuilder)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1934,12 +1969,17 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "allimagebuildversions",
+      "service": "Amazon EC2 Image Builder (imagebuilder)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "workflowexecution",
       "service": "Amazon EC2 Image Builder (imagebuilder)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "allimagebuildversions",
+      "resource": "allworkflowbuildversions",
       "service": "Amazon EC2 Image Builder (imagebuilder)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -1954,6 +1994,41 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "stop-instance",
+      "service": "Amazon EventBridge (events)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "endpoint",
+      "service": "Amazon EventBridge (events)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "reboot-instance",
+      "service": "Amazon EventBridge (events)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "replay",
+      "service": "Amazon EventBridge (events)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "create-snapshot",
+      "service": "Amazon EventBridge (events)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "key",
+      "service": "Amazon EventBridge (events)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "api-destination",
+      "service": "Amazon EventBridge (events)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "terminate-instance",
       "service": "Amazon EventBridge (events)",
       "reason": "resource_not_in_tag_action_scope"
@@ -1964,37 +2039,7 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "create-snapshot",
-      "service": "Amazon EventBridge (events)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "replay",
-      "service": "Amazon EventBridge (events)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "reboot-instance",
-      "service": "Amazon EventBridge (events)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "connection",
-      "service": "Amazon EventBridge (events)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
       "resource": "alias",
-      "service": "Amazon EventBridge (events)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "key",
-      "service": "Amazon EventBridge (events)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "endpoint",
       "service": "Amazon EventBridge (events)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -2004,12 +2049,7 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "api-destination",
-      "service": "Amazon EventBridge (events)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "stop-instance",
+      "resource": "connection",
       "service": "Amazon EventBridge (events)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -2024,18 +2064,58 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "screen",
+      "resource": "table",
       "service": "Amazon Honeycode (honeycode)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "table",
+      "resource": "screen",
       "service": "Amazon Honeycode (honeycode)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
       "resource": "algorithm",
       "service": "Amazon Forecast (forecast)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "wildcard-legacy-phone-number",
+      "service": "Amazon Connect (connect)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "qualified-aws-managed-view",
+      "service": "Amazon Connect (connect)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "wildcard-agent-status",
+      "service": "Amazon Connect (connect)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "aws-managed-view",
+      "service": "Amazon Connect (connect)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "legacy-phone-number",
+      "service": "Amazon Connect (connect)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "wildcard-quick-connect",
+      "service": "Amazon Connect (connect)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "wildcard-queue",
+      "service": "Amazon Connect (connect)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "wildcard-contact-flow",
+      "service": "Amazon Connect (connect)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -2049,43 +2129,8 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "qualified-aws-managed-view",
-      "service": "Amazon Connect (connect)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "aws-managed-view",
-      "service": "Amazon Connect (connect)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "wildcard-contact-flow",
-      "service": "Amazon Connect (connect)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "wildcard-legacy-phone-number",
-      "service": "Amazon Connect (connect)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "wildcard-queue",
-      "service": "Amazon Connect (connect)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "wildcard-quick-connect",
-      "service": "Amazon Connect (connect)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "wildcard-agent-status",
-      "service": "Amazon Connect (connect)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "legacy-phone-number",
-      "service": "Amazon Connect (connect)",
+      "resource": "access-control-configuration",
+      "service": "Amazon Kendra (kendra)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -2094,17 +2139,12 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "access-control-configuration",
-      "service": "Amazon Kendra (kendra)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "slottype version",
+      "resource": "intent version",
       "service": "Amazon Lex (lex)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "intent version",
+      "resource": "slottype version",
       "service": "Amazon Lex (lex)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -2129,6 +2169,11 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "cloudformationstackrecord",
+      "service": "Amazon Lightsail (lightsail)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "loadbalancertlscertificate",
       "service": "Amazon Lightsail (lightsail)",
       "reason": "resource_not_in_tag_action_scope"
@@ -2139,22 +2184,7 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "cloudformationstackrecord",
-      "service": "Amazon Lightsail (lightsail)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
       "resource": "group",
-      "service": "Amazon Managed Streaming for Apache Kafka (kafka)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "transactional-id",
-      "service": "Amazon Managed Streaming for Apache Kafka (kafka)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "topic-reassignment",
       "service": "Amazon Managed Streaming for Apache Kafka (kafka)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -2169,13 +2199,18 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "multiregionparametergroup",
-      "service": "Amazon MemoryDB (memorydb)",
+      "resource": "transactional-id",
+      "service": "Amazon Managed Streaming for Apache Kafka (kafka)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "configuration",
-      "service": "Amazon One Enterprise (one)",
+      "resource": "topic-reassignment",
+      "service": "Amazon Managed Streaming for Apache Kafka (kafka)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "multiregionparametergroup",
+      "service": "Amazon MemoryDB (memorydb)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -2184,13 +2219,13 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "export-task",
-      "service": "Amazon Neptune Analytics (neptune-graph)",
+      "resource": "configuration",
+      "service": "Amazon One Enterprise (one)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "import-task",
-      "service": "Amazon Neptune Analytics (neptune-graph)",
+      "resource": "eula-acceptance",
+      "service": "Amazon Nimble Studio (nimble)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -2199,8 +2234,13 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "eula-acceptance",
-      "service": "Amazon Nimble Studio (nimble)",
+      "resource": "import-task",
+      "service": "Amazon Neptune Analytics (neptune-graph)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "export-task",
+      "service": "Amazon Neptune Analytics (neptune-graph)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -2214,26 +2254,6 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "schema",
-      "service": "Amazon Personalize (personalize)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "datainsightsjob",
-      "service": "Amazon Personalize (personalize)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "featuretransformation",
-      "service": "Amazon Personalize (personalize)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "algorithm",
-      "service": "Amazon Personalize (personalize)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
       "resource": "metricattribution",
       "service": "Amazon Personalize (personalize)",
       "reason": "resource_not_in_tag_action_scope"
@@ -2244,67 +2264,32 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "algorithm",
+      "service": "Amazon Personalize (personalize)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "featuretransformation",
+      "service": "Amazon Personalize (personalize)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "schema",
+      "service": "Amazon Personalize (personalize)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "datainsightsjob",
+      "service": "Amazon Personalize (personalize)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "application",
       "service": "Amazon Q Business Q Apps (qapps)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "journeys",
-      "service": "Amazon Pinpoint (mobiletargeting)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "journey-metrics",
-      "service": "Amazon Pinpoint (mobiletargeting)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "campaign-metrics",
-      "service": "Amazon Pinpoint (mobiletargeting)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "export-job",
-      "service": "Amazon Pinpoint (mobiletargeting)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "events",
-      "service": "Amazon Pinpoint (mobiletargeting)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "user",
-      "service": "Amazon Pinpoint (mobiletargeting)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "verify-otp",
-      "service": "Amazon Pinpoint (mobiletargeting)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "messages",
-      "service": "Amazon Pinpoint (mobiletargeting)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "journey-execution-activity-metrics",
-      "service": "Amazon Pinpoint (mobiletargeting)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "application-metrics",
-      "service": "Amazon Pinpoint (mobiletargeting)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "templates",
-      "service": "Amazon Pinpoint (mobiletargeting)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "attribute",
+      "resource": "journey-execution-metrics",
       "service": "Amazon Pinpoint (mobiletargeting)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -2314,7 +2299,17 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "channels",
+      "resource": "channel",
+      "service": "Amazon Pinpoint (mobiletargeting)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "user",
+      "service": "Amazon Pinpoint (mobiletargeting)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "events",
       "service": "Amazon Pinpoint (mobiletargeting)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -2324,32 +2319,22 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "import-job",
+      "resource": "campaign-metrics",
       "service": "Amazon Pinpoint (mobiletargeting)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "phone-number-validate",
+      "resource": "journey-metrics",
       "service": "Amazon Pinpoint (mobiletargeting)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "otp",
+      "resource": "verify-otp",
       "service": "Amazon Pinpoint (mobiletargeting)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "journey-execution-metrics",
-      "service": "Amazon Pinpoint (mobiletargeting)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "apps",
-      "service": "Amazon Pinpoint (mobiletargeting)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "recommender",
+      "resource": "application-metrics",
       "service": "Amazon Pinpoint (mobiletargeting)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -2359,12 +2344,67 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "journeys",
+      "service": "Amazon Pinpoint (mobiletargeting)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "otp",
+      "service": "Amazon Pinpoint (mobiletargeting)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "journey-execution-activity-metrics",
+      "service": "Amazon Pinpoint (mobiletargeting)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "import-job",
+      "service": "Amazon Pinpoint (mobiletargeting)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "templates",
+      "service": "Amazon Pinpoint (mobiletargeting)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "export-job",
+      "service": "Amazon Pinpoint (mobiletargeting)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "recommender",
+      "service": "Amazon Pinpoint (mobiletargeting)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "reports",
       "service": "Amazon Pinpoint (mobiletargeting)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "channel",
+      "resource": "channels",
+      "service": "Amazon Pinpoint (mobiletargeting)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "attribute",
+      "service": "Amazon Pinpoint (mobiletargeting)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "messages",
+      "service": "Amazon Pinpoint (mobiletargeting)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "phone-number-validate",
+      "service": "Amazon Pinpoint (mobiletargeting)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "apps",
       "service": "Amazon Pinpoint (mobiletargeting)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -2379,48 +2419,13 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "endpointaccess",
-      "service": "Amazon Redshift Serverless (redshift-serverless)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
       "resource": "managed-workgroup",
       "service": "Amazon Redshift Serverless (redshift-serverless)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "vpc",
-      "service": "Amazon Route 53 (route53)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "hostedzone",
-      "service": "Amazon Route 53 (route53)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "change",
-      "service": "Amazon Route 53 (route53)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "trafficpolicy",
-      "service": "Amazon Route 53 (route53)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "delegationset",
-      "service": "Amazon Route 53 (route53)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "trafficpolicyinstance",
-      "service": "Amazon Route 53 (route53)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "queryloggingconfig",
-      "service": "Amazon Route 53 (route53)",
+      "resource": "endpointaccess",
+      "service": "Amazon Redshift Serverless (redshift-serverless)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -2434,13 +2439,43 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "routingcontrol",
-      "service": "Amazon Route 53 Recovery Controls (route53-recovery-control-config)",
+      "resource": "queryloggingconfig",
+      "service": "Amazon Route 53 (route53)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "resolver-config",
-      "service": "Amazon Route 53 Resolver (route53resolver)",
+      "resource": "trafficpolicyinstance",
+      "service": "Amazon Route 53 (route53)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "vpc",
+      "service": "Amazon Route 53 (route53)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "hostedzone",
+      "service": "Amazon Route 53 (route53)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "trafficpolicy",
+      "service": "Amazon Route 53 (route53)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "change",
+      "service": "Amazon Route 53 (route53)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "delegationset",
+      "service": "Amazon Route 53 (route53)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "routingcontrol",
+      "service": "Amazon Route 53 Recovery Controls (route53-recovery-control-config)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -2454,17 +2489,22 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "dbname",
-      "service": "Amazon Redshift (redshift)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
       "resource": "namespace",
       "service": "Amazon Redshift (redshift)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "assetbundleexportjob",
+      "resource": "dbname",
+      "service": "Amazon Redshift (redshift)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "resolver-config",
+      "service": "Amazon Route 53 Resolver (route53resolver)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "automationjob",
       "service": "Amazon QuickSight (quicksight)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -2474,12 +2514,7 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "automationjob",
-      "service": "Amazon QuickSight (quicksight)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "automationgroup",
+      "resource": "assetbundleexportjob",
       "service": "Amazon QuickSight (quicksight)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -2489,12 +2524,7 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "assetbundleimportjob",
-      "service": "Amazon QuickSight (quicksight)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "refreshschedule",
+      "resource": "assignment",
       "service": "Amazon QuickSight (quicksight)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -2504,12 +2534,7 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "extensionaccess",
-      "service": "Amazon QuickSight (quicksight)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "limitsprofile",
+      "resource": "agent",
       "service": "Amazon QuickSight (quicksight)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -2519,7 +2544,7 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "assignment",
+      "resource": "limitsprofile",
       "service": "Amazon QuickSight (quicksight)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -2529,13 +2554,33 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "extensionaccess",
+      "service": "Amazon QuickSight (quicksight)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "automationgroup",
+      "service": "Amazon QuickSight (quicksight)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "assetbundleimportjob",
+      "service": "Amazon QuickSight (quicksight)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "account",
       "service": "Amazon QuickSight (quicksight)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "agent",
+      "resource": "refreshschedule",
       "service": "Amazon QuickSight (quicksight)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "policy-store-alias",
+      "service": "Amazon Verified Permissions (verifiedpermissions)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -2554,28 +2599,38 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "multi-region-endpoint",
-      "service": "Amazon Simple Email Service v2 (ses)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "policy-store-alias",
-      "service": "Amazon Verified Permissions (verifiedpermissions)",
+      "resource": "data-group",
+      "service": "Amazon RDS (rds)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
       "resource": "group",
-      "service": "Apache Kafka APIs for Amazon MSK clusters (kafka-cluster)",
+      "service": "Amazon EC2 (ec2)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "transactional-id",
-      "service": "Apache Kafka APIs for Amazon MSK clusters (kafka-cluster)",
+      "resource": "role",
+      "service": "Amazon EC2 (ec2)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "topic",
-      "service": "Apache Kafka APIs for Amazon MSK clusters (kafka-cluster)",
+      "resource": "certificate",
+      "service": "Amazon EC2 (ec2)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "elastic-inference",
+      "service": "Amazon EC2 (ec2)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "license-configuration",
+      "service": "Amazon EC2 (ec2)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "vpn-connection-device-type",
+      "service": "Amazon EC2 (ec2)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
@@ -2594,52 +2649,32 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
+      "resource": "group",
+      "service": "Apache Kafka APIs for Amazon MSK clusters (kafka-cluster)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "transactional-id",
+      "service": "Apache Kafka APIs for Amazon MSK clusters (kafka-cluster)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "topic",
+      "service": "Apache Kafka APIs for Amazon MSK clusters (kafka-cluster)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
       "resource": "quota",
       "service": "Service Quotas (servicequotas)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "group",
-      "service": "Amazon EC2 (ec2)",
+      "resource": "account",
+      "service": "Amazon WorkSpaces (workspaces)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "license-configuration",
-      "service": "Amazon EC2 (ec2)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "role",
-      "service": "Amazon EC2 (ec2)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "certificate",
-      "service": "Amazon EC2 (ec2)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "vpn-connection-device-type",
-      "service": "Amazon EC2 (ec2)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "elastic-inference",
-      "service": "Amazon EC2 (ec2)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "shared-model",
-      "service": "Amazon SageMaker (sagemaker)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "shared-model-event",
-      "service": "Amazon SageMaker (sagemaker)",
-      "reason": "resource_not_in_tag_action_scope"
-    },
-    {
-      "resource": "sagemaker-catalog",
+      "resource": "monitoring-schedule-alert",
       "service": "Amazon SageMaker (sagemaker)",
       "reason": "resource_not_in_tag_action_scope"
     },
@@ -2649,12 +2684,22 @@
       "reason": "resource_not_in_tag_action_scope"
     },
     {
-      "resource": "monitoring-schedule-alert",
+      "resource": "shared-model-event",
       "service": "Amazon SageMaker (sagemaker)",
       "reason": "resource_not_in_tag_action_scope"
     },
     {
       "resource": "mlflow-tracking-server",
+      "service": "Amazon SageMaker (sagemaker)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "sagemaker-catalog",
+      "service": "Amazon SageMaker (sagemaker)",
+      "reason": "resource_not_in_tag_action_scope"
+    },
+    {
+      "resource": "shared-model",
       "service": "Amazon SageMaker (sagemaker)",
       "reason": "resource_not_in_tag_action_scope"
     }
@@ -2711,15 +2756,15 @@
     }
   ],
   "services_without_tagging_api": [
+    "AWS Account Management (account)",
+    "AWS Cloud Control API (cloudformation)",
     "AWS Agent Registry Public Search and Discovery (agent-discovery)",
     "AWS Abuse Signal API (abuse)",
-    "AWS Action Recommendations (action-recommendations)",
     "AWS Activate (activate)",
-    "AWS Cloud Control API (cloudformation)",
-    "AWS Account Management (account)",
+    "AWS Action Recommendations (action-recommendations)",
+    "AWS App Mesh Preview (appmesh-preview)",
     "AWS Amplify Admin (amplifybackend)",
     "AWS App Studio (appstudio)",
-    "AWS App Mesh Preview (appmesh-preview)",
     "AWS App2Container (a2c)",
     "AWS Application Transformation Service (application-transformation)",
     "AWS Auto Scaling (autoscaling-plans)",
@@ -2728,23 +2773,23 @@
     "AWS CodeDeploy secure host commands service (codedeploy-commands-secure)",
     "AWS Consolidated Billing (consolidatedbilling)",
     "AWS Connector Service (awsconnector)",
-    "AWS Control Catalog (controlcatalog)",
     "AWS Compute Optimizer (compute-optimizer)",
     "AWS Cost Optimization Hub (cost-optimization-hub)",
+    "AWS Control Catalog (controlcatalog)",
     "AWS Customer Verification Service (customer-verification)",
-    "AWS Continuum (continuum)",
     "AWS Edge Analytics Platform (apex)",
     "AWS Elemental Appliances and Software (elemental-appliances-software)",
     "AWS Elemental Appliances and Software Activation Service (elemental-activations)",
     "AWS Elemental Support Content (elemental-support-content)",
-    "AWS FinOps Agent (finops-agent)",
     "AWS Free Tier (freetier)",
+    "AWS Glue Data Catalog (aws-catalog)",
+    "AWS Greenlight (greenlight)",
     "AWS Health APIs and Notifications (health)",
     "AWS IAM Identity Center OIDC service (sso-oauth)",
     "AWS IAM Identity Center directory (sso-directory)",
     "AWS Identity Store Auth (identitystore-auth)",
-    "AWS Identity Sync (identity-sync)",
     "AWS Import Export Disk Service (importexport)",
+    "AWS Identity Sync (identity-sync)",
     "AWS Identity Store (identitystore)",
     "AWS IoT Device Tester (iot-device-tester)",
     "AWS IoT Jobs DataPlane (iotjobsdata)",
@@ -2755,6 +2800,7 @@
     "AWS Migration Acceleration Program Credits (mapcredits)",
     "AWS Migration Hub Strategy Recommendations (migrationhub-strategy)",
     "AWS Network Manager Chat (networkmanager-chat)",
+    "AWS Ops Agent for FinOps (finops-agent)",
     "AWS Partner central account management (partnercentral-account-management)",
     "AWS Price List (pricing)",
     "AWS PricingPlanManager Service (pricingplanmanager)",
@@ -2764,36 +2810,36 @@
     "AWS Shield network security director (network-security-director)",
     "AWS Signin (signin)",
     "AWS Startups (startups)",
-    "AWS Sustainability (sustainability)",
     "AWS Snowball (snowball)",
+    "AWS Sustainability (sustainability)",
     "AWS Systems Manager GUI Connect (ssm-guiconnect)",
     "AWS Tiros (tiros)",
     "AWS Tax Settings (tax)",
     "AWS User Experience Customization (uxc)",
-    "AWS Trusted Advisor (trustedadvisor)",
     "AWS Verified Access (verified-access)",
+    "AWS Trusted Advisor (trustedadvisor)",
     "AWS User Subscriptions (user-subscriptions)",
     "AWS Workload Telemetry Service (workload-telemetry)",
     "AWS Billing And Cost Management Recommended Actions (bcm-recommended-actions)",
     "AWS Management Console Mobile App (consoleapp)",
-    "AWS Marketplace Commerce Analytics Service (marketplacecommerceanalytics)",
     "AWS Billing Console (aws-portal)",
-    "AWS Marketplace Entitlement Service (aws-marketplace)",
+    "AWS Marketplace Commerce Analytics Service (marketplacecommerceanalytics)",
     "AWS Marketplace Image Building Service (aws-marketplace)",
-    "AWS Marketplace Metering Service (aws-marketplace)",
-    "AWS Marketplace Private Marketplace (aws-marketplace)",
     "AWS Marketplace Management Portal (aws-marketplace-management)",
     "AWS Marketplace Discovery (aws-marketplace)",
-    "AWS Marketplace Reporting (aws-marketplace)",
-    "AWS Marketplace Procurement Systems Integration (aws-marketplace)",
     "AWS Marketplace (aws-marketplace)",
+    "AWS Marketplace Entitlement Service (aws-marketplace)",
+    "AWS Marketplace Private Marketplace (aws-marketplace)",
+    "AWS Marketplace Metering Service (aws-marketplace)",
+    "AWS Marketplace Reporting (aws-marketplace)",
+    "AWS Marketplace Procurement System Integration (aws-marketplace)",
+    "AWS Support Plans (supportplans)",
     "AWS Support Console (support-console)",
     "AWS Support App in Slack (supportapp)",
-    "AWS Support Plans (supportplans)",
     "AWS Support (support)",
     "Amazon API Gateway (execute-api)",
-    "Amazon Bio Discovery (researchstudio)",
     "Amazon Bedrock Web Search (bedrock-websearch)",
+    "Amazon Bio Discovery (researchstudio)",
     "Amazon CloudFront KeyValueStore (cloudfront-keyvaluestore)",
     "Amazon CodeGuru (codeguru)",
     "Amazon Cognito Sync (cognito-sync)",
@@ -2812,13 +2858,13 @@
     "Amazon Location Service Routes (geo-routes)",
     "Amazon Managed Blockchain Query (managedblockchain-query)",
     "Amazon Message Delivery Service (ec2messages)",
+    "Amazon Mechanical Turk (mechanicalturk)",
     "Amazon Mobile Analytics (mobileanalytics)",
     "Amazon Message Gateway Service (ssmmessages)",
-    "Amazon Mechanical Turk (mechanicalturk)",
-    "Amazon Neptune (neptune-db)",
     "Amazon Nova Act (nova-act)",
-    "Amazon Pinpoint SMS and Voice Service (sms-voice)",
+    "Amazon Neptune (neptune-db)",
     "Amazon OpenSearch (opensearch)",
+    "Amazon Pinpoint SMS and Voice Service (sms-voice)",
     "Amazon RHEL Knowledgebase Portal (rhelkb)",
     "Amazon Route 53 Recovery Cluster (route53-recovery-cluster)",
     "Amazon S3 Object Lambda (s3-object-lambda)",
@@ -2830,8 +2876,8 @@
     "Amazon SES (ses)",
     "Amazon WorkMail Message Flow (workmailmessageflow)",
     "Amazon WorkSpaces Application Manager (wam)",
-    "Amazon WorkSpaces AgentAccess MCP Server (agentaccess-mcp)",
     "Amazon WorkDocs (workdocs)",
+    "Amazon WorkSpaces AgentAccess MCP Server (agentaccess-mcp)",
     "AmazonMediaImport (mediaimport)",
     "Application Discovery Arsenal (arsenal)",
     "Database Query Metadata Service (dbqms)",
@@ -2841,10 +2887,10 @@
     {
       "name": "AWS Amplify (amplify)",
       "taggable": [
+        "branches",
         "webhooks",
-        "apps",
         "domains",
-        "branches"
+        "apps"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -2854,16 +2900,35 @@
     {
       "name": "AWS App Runner (apprunner)",
       "taggable": [
-        "connection",
         "vpcconnector",
-        "vpcingressconnection",
+        "autoscalingconfiguration",
         "service",
+        "vpcingressconnection",
         "observabilityconfiguration",
-        "autoscalingconfiguration"
+        "connection"
       ],
       "conditionally_taggable": [],
       "untaggable": [
         "webacl"
+      ]
+    },
+    {
+      "name": "AWS AppConfig (appconfig)",
+      "taggable": [
+        "deployment",
+        "experimentrun",
+        "deploymentstrategy",
+        "experimentdefinition",
+        "extensionassociation",
+        "environment",
+        "configuration",
+        "extension",
+        "configurationprofile",
+        "application"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "hostedconfigurationversion"
       ]
     },
     {
@@ -2873,35 +2938,34 @@
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "report",
         "agreement",
-        "customer-agreement"
+        "customer-agreement",
+        "report"
       ]
     },
     {
-      "name": "AWS AppConfig (appconfig)",
+      "name": "AWS AppSync (appsync)",
       "taggable": [
-        "environment",
-        "deploymentstrategy",
-        "configurationprofile",
-        "application",
-        "experimentrun",
-        "extensionassociation",
-        "experimentdefinition",
-        "deployment",
-        "configuration",
-        "extension"
+        "channelnamespace",
+        "domain",
+        "graphqlapi",
+        "api"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "hostedconfigurationversion"
+        "field",
+        "mergedapiassociation",
+        "datasource",
+        "type",
+        "function",
+        "sourceapiassociation"
       ]
     },
     {
       "name": "AWS Audit Manager (auditmanager)",
       "taggable": [
-        "control",
         "assessment",
+        "control",
         "assessmentframework"
       ],
       "conditionally_taggable": [],
@@ -2910,35 +2974,17 @@
       ]
     },
     {
-      "name": "AWS AppSync (appsync)",
-      "taggable": [
-        "domain",
-        "channelnamespace",
-        "api",
-        "graphqlapi"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "function",
-        "field",
-        "type",
-        "mergedapiassociation",
-        "sourceapiassociation",
-        "datasource"
-      ]
-    },
-    {
       "name": "AWS Batch (batch)",
       "taggable": [
-        "quota-share",
-        "job",
         "job-queue",
-        "service-job",
-        "job-definition-revision",
-        "service-environment",
         "scheduling-policy",
+        "service-job",
+        "job",
+        "compute-environment",
+        "service-environment",
         "consumable-resource",
-        "compute-environment"
+        "quota-share",
+        "job-definition-revision"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -2960,17 +3006,17 @@
     {
       "name": "AWS CloudFormation (cloudformation)",
       "taggable": [
-        "changeset",
+        "stackset",
         "stack",
-        "stackset"
+        "changeset"
       ],
       "conditionally_taggable": [],
       "untaggable": [
         "generatedtemplate",
         "stackset-target",
         "typehook",
-        "type",
-        "resourcescan"
+        "resourcescan",
+        "type"
       ]
     },
     {
@@ -2995,16 +3041,51 @@
       "untaggable": [
         "fleet",
         "report",
-        "build-batch",
         "build",
-        "sandbox"
+        "sandbox",
+        "build-batch"
+      ]
+    },
+    {
+      "name": "AWS Continuum (continuum)",
+      "taggable": [
+        "supply-chain-policy-exception",
+        "supply-chain-policy"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "collectors",
+        "supply-chain-managed-policy",
+        "code-findings",
+        "integrations",
+        "code-scans",
+        "code-issues",
+        "environments"
+      ]
+    },
+    {
+      "name": "AWS Config (config)",
+      "taggable": [
+        "configrule",
+        "configurationaggregator",
+        "connector",
+        "storedquery",
+        "conformancepack",
+        "organizationconformancepack",
+        "organizationconfigrule",
+        "aggregationauthorization",
+        "configurationrecorder"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "remediationconfiguration"
       ]
     },
     {
       "name": "AWS Control Tower (controltower)",
       "taggable": [
-        "landingzone",
         "enabledcontrol",
+        "landingzone",
         "enabledbaseline"
       ],
       "conditionally_taggable": [],
@@ -3025,117 +3106,99 @@
     {
       "name": "AWS Data Exchange (dataexchange)",
       "taggable": [
-        "data-grants",
         "data-sets",
-        "revisions",
         "event-actions",
-        "assets"
+        "assets",
+        "data-grants",
+        "revisions"
       ],
       "conditionally_taggable": [],
       "untaggable": [
         "entitled-revisions",
-        "entitled-assets",
         "entitled-data-sets",
+        "entitled-assets",
         "jobs"
       ]
     },
     {
-      "name": "AWS Config (config)",
+      "name": "AWS Device Farm (devicefarm)",
       "taggable": [
-        "storedquery",
-        "organizationconfigrule",
-        "configrule",
-        "organizationconformancepack",
-        "configurationaggregator",
-        "aggregationauthorization",
-        "connector",
-        "conformancepack",
-        "configurationrecorder"
+        "project",
+        "testgrid-session",
+        "session",
+        "devicepool",
+        "vpceconfiguration",
+        "networkprofile",
+        "device",
+        "deviceinstance",
+        "run",
+        "testgrid-project",
+        "instanceprofile"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "remediationconfiguration"
+        "test",
+        "job",
+        "artifact",
+        "sample",
+        "upload",
+        "suite"
       ]
     },
     {
       "name": "AWS DevOps Agent Service (aidevops)",
       "taggable": [
-        "private-connection",
         "service",
+        "private-connection",
         "agentspace"
       ],
       "conditionally_taggable": [],
       "untaggable": [
         "associations",
         "asset",
-        "access-profile",
-        "trigger"
-      ]
-    },
-    {
-      "name": "AWS Device Farm (devicefarm)",
-      "taggable": [
-        "run",
-        "vpceconfiguration",
-        "session",
-        "testgrid-project",
-        "project",
-        "testgrid-session",
-        "instanceprofile",
-        "networkprofile",
-        "devicepool",
-        "deviceinstance",
-        "device"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "suite",
-        "test",
-        "job",
-        "upload",
-        "sample",
-        "artifact"
+        "trigger",
+        "access-profile"
       ]
     },
     {
       "name": "AWS Elastic Beanstalk (elasticbeanstalk)",
       "taggable": [
-        "applicationversion",
         "environment",
-        "application",
-        "configurationtemplate"
+        "configurationtemplate",
+        "applicationversion",
+        "application"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "solutionstack",
-        "platform"
-      ]
-    },
-    {
-      "name": "AWS Elemental MediaConvert (mediaconvert)",
-      "taggable": [
-        "preset",
-        "job",
-        "jobtemplate",
-        "queue"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "certificateassociation"
+        "platform",
+        "solutionstack"
       ]
     },
     {
       "name": "AWS Elemental MediaPackage V2 (mediapackagev2)",
       "taggable": [
-        "originendpoint",
-        "harvestjob",
         "channel",
-        "channelgroup"
+        "harvestjob",
+        "channelgroup",
+        "originendpoint"
       ],
       "conditionally_taggable": [],
       "untaggable": [
         "originendpointpolicy",
         "channelpolicy"
+      ]
+    },
+    {
+      "name": "AWS Elemental MediaConvert (mediaconvert)",
+      "taggable": [
+        "jobtemplate",
+        "job",
+        "queue",
+        "preset"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "certificateassociation"
       ]
     },
     {
@@ -3152,48 +3215,48 @@
     {
       "name": "AWS Elemental MediaTailor (mediatailor)",
       "taggable": [
-        "vodsource",
-        "playbackconfiguration",
-        "channel",
         "sourcelocation",
-        "livesource"
+        "channel",
+        "vodsource",
+        "livesource",
+        "playbackconfiguration"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "program",
-        "prefetchschedule"
+        "prefetchschedule",
+        "program"
       ]
     },
     {
       "name": "AWS Elemental MediaConnect (mediaconnect)",
       "taggable": [
-        "flow",
+        "source",
+        "routerinput",
+        "output",
+        "entitlement",
+        "mediastream",
+        "routernetworkinterface",
         "destinationendpoint",
         "sourceendpoint",
-        "vpcinterface",
         "routeroutput",
-        "entitlement",
-        "routernetworkinterface",
-        "output",
-        "mediastream",
-        "source",
-        "routerinput"
+        "vpcinterface",
+        "flow"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "offering",
-        "reservation",
-        "bridge",
         "gateway",
-        "gatewayinstance"
+        "bridge",
+        "gatewayinstance",
+        "offering",
+        "reservation"
       ]
     },
     {
       "name": "AWS Fault Injection Service (fis)",
       "taggable": [
+        "experiment",
         "experiment-template",
-        "action",
-        "experiment"
+        "action"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -3203,62 +3266,42 @@
     {
       "name": "AWS Elemental MediaLive (medialive)",
       "taggable": [
-        "cluster",
-        "reservation",
-        "signal-map",
-        "eventbridge-rule-template",
         "node",
-        "multiplex",
-        "input-security-group",
-        "input",
-        "sdi-source",
-        "channel-placement-group",
-        "cloudwatch-alarm-template-group",
-        "cloudwatch-alarm-template",
-        "network",
         "channel",
-        "eventbridge-rule-template-group"
+        "cloudwatch-alarm-template",
+        "cluster",
+        "sdi-source",
+        "input-security-group",
+        "cloudwatch-alarm-template-group",
+        "signal-map",
+        "channel-placement-group",
+        "multiplex",
+        "eventbridge-rule-template",
+        "input",
+        "eventbridge-rule-template-group",
+        "network",
+        "reservation"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "offering",
-        "input-device"
+        "input-device",
+        "offering"
       ]
     },
     {
       "name": "AWS Ground Station (groundstation)",
       "taggable": [
-        "config",
+        "ephemerisitem",
+        "dataflowendpointgroup",
         "missionprofile",
         "contact",
-        "ephemerisitem",
-        "dataflowendpointgroup"
+        "config"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "satellite",
+        "groundstationresource",
         "agent",
-        "groundstationresource"
-      ]
-    },
-    {
-      "name": "AWS End User Messaging SMS and Voice V2 (sms-voice)",
-      "taggable": [
-        "senderid",
-        "pool",
-        "notifyconfiguration",
-        "configurationset",
-        "protectconfiguration",
-        "rcsagent",
-        "verifieddestinationnumber",
-        "registration",
-        "phonenumber",
-        "registrationattachment",
-        "optoutlist"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "message"
+        "satellite"
       ]
     },
     {
@@ -3272,6 +3315,26 @@
       ]
     },
     {
+      "name": "AWS End User Messaging SMS and Voice V2 (sms-voice)",
+      "taggable": [
+        "protectconfiguration",
+        "registrationattachment",
+        "registration",
+        "notifyconfiguration",
+        "configurationset",
+        "rcsagent",
+        "verifieddestinationnumber",
+        "pool",
+        "optoutlist",
+        "phonenumber",
+        "senderid"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "message"
+      ]
+    },
+    {
       "name": "AWS Interconnect (interconnect)",
       "taggable": [
         "connection"
@@ -3282,34 +3345,22 @@
       ]
     },
     {
-      "name": "AWS IoT Analytics (iotanalytics)",
-      "taggable": [
-        "channel"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "pipeline",
-        "dataset",
-        "datastore"
-      ]
-    },
-    {
       "name": "AWS HealthOmics (omics)",
       "taggable": [
-        "run",
+        "runbatch",
+        "workflowversion",
+        "variantstore",
+        "readset",
         "annotationstoreversion",
         "referencestore",
-        "variantstore",
         "rungroup",
         "sequencestore",
-        "readset",
         "annotationstore",
-        "runbatch",
-        "configuration",
+        "reference",
         "workflow",
-        "runcache",
-        "workflowversion",
-        "reference"
+        "configuration",
+        "run",
+        "runcache"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -3317,11 +3368,37 @@
       ]
     },
     {
+      "name": "AWS IoT Analytics (iotanalytics)",
+      "taggable": [
+        "channel"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "dataset",
+        "datastore",
+        "pipeline"
+      ]
+    },
+    {
+      "name": "AWS IAM Identity Center (sso)",
+      "taggable": [
+        "application",
+        "instance",
+        "permissionset",
+        "trustedtokenissuer"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "account",
+        "applicationprovider"
+      ]
+    },
+    {
       "name": "AWS IoT Greengrass V2 (greengrass)",
       "taggable": [
-        "deployment",
-        "coredevice",
         "component",
+        "coredevice",
+        "deployment",
         "componentversion"
       ],
       "conditionally_taggable": [],
@@ -3330,27 +3407,13 @@
       ]
     },
     {
-      "name": "AWS IAM Identity Center (sso)",
-      "taggable": [
-        "instance",
-        "application",
-        "permissionset",
-        "trustedtokenissuer"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "applicationprovider",
-        "account"
-      ]
-    },
-    {
       "name": "AWS IoT TwinMaker (iottwinmaker)",
       "taggable": [
-        "workspace",
-        "componenttype",
-        "scene",
         "syncjob",
-        "entity"
+        "componenttype",
+        "entity",
+        "scene",
+        "workspace"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -3361,70 +3424,72 @@
       "name": "AWS IoT Greengrass (greengrass)",
       "taggable": [
         "group",
+        "subscriptiondefinition",
+        "deployment",
         "loggerdefinition",
         "coredefinition",
         "bulkdeployment",
-        "deployment",
         "devicedefinition",
-        "subscriptiondefinition",
-        "connectordefinition",
+        "functiondefinition",
         "resourcedefinition",
-        "functiondefinition"
+        "connectordefinition"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "certificateauthority",
         "subscriptiondefinitionversion",
-        "loggerdefinitionversion",
-        "groupversion",
+        "certificateauthority",
         "coredefinitionversion",
-        "connectordefinitionversion",
-        "functiondefinitionversion",
         "resourcedefinitionversion",
-        "thingruntimeconfig",
-        "devicedefinitionversion",
+        "connectivityinfo",
+        "connectordefinitionversion",
+        "loggerdefinitionversion",
+        "functiondefinitionversion",
+        "groupversion",
         "thing",
-        "connectivityinfo"
+        "thingruntimeconfig",
+        "devicedefinitionversion"
       ]
     },
     {
       "name": "AWS Identity and Access Management (IAM) (iam)",
       "taggable": [
-        "oidc-provider",
-        "role",
-        "user",
-        "instance-profile",
-        "mfa",
         "server-certificate",
-        "saml-provider"
+        "role",
+        "instance-profile",
+        "workload-identity-provider",
+        "user",
+        "workload-identity-template",
+        "oidc-provider",
+        "saml-provider",
+        "mfa"
       ],
       "conditionally_taggable": [
         "policy"
       ],
       "untaggable": [
         "group",
-        "role-template",
+        "delegation-request",
         "access-report",
         "federated-user",
+        "role-template",
         "sms-mfa",
-        "assumed-role",
-        "delegation-request"
+        "assumed-role"
       ]
     },
     {
       "name": "AWS IoT Wireless (iotwireless)",
       "taggable": [
-        "multicastgroup",
-        "importtask",
-        "wirelessgateway",
-        "wirelessdevice",
-        "destination",
-        "fuotatask",
-        "serviceprofile",
-        "deviceprofile",
         "wirelessgatewaytaskdefinition",
+        "fuotatask",
+        "wirelessgateway",
+        "importtask",
+        "destination",
         "sidewalkaccount",
-        "networkanalyzerconfiguration"
+        "networkanalyzerconfiguration",
+        "deviceprofile",
+        "serviceprofile",
+        "multicastgroup",
+        "wirelessdevice"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -3435,34 +3500,34 @@
     {
       "name": "AWS Glue (glue)",
       "taggable": [
-        "integration",
-        "integrationresourceproperty",
-        "session",
-        "catalog",
-        "table",
-        "usageprofile",
-        "trigger",
-        "workflow",
-        "userdefinedfunction",
-        "schema",
+        "crawler",
         "mltransform",
         "tableversion",
-        "registry",
-        "job",
-        "customentitytype",
-        "dataqualityevaluationconfig",
+        "userdefinedfunction",
         "blueprint",
+        "integration",
+        "usageprofile",
+        "workflow",
         "connectiontype",
-        "devendpoint",
-        "connection",
+        "catalog",
+        "trigger",
+        "session",
+        "table",
+        "job",
         "dataqualityruleset",
-        "crawler",
-        "database"
+        "integrationresourceproperty",
+        "devendpoint",
+        "customentitytype",
+        "database",
+        "schema",
+        "registry",
+        "dataqualityevaluationconfig",
+        "connection"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "rootcatalog",
-        "completion"
+        "completion",
+        "rootcatalog"
       ]
     },
     {
@@ -3500,21 +3565,21 @@
     {
       "name": "AWS Lambda (lambda)",
       "taggable": [
+        "function alias",
+        "capacityprovider",
+        "microvmimage",
+        "function version",
+        "eventsourcemapping",
+        "runtimeversion",
+        "code signing config",
+        "webfunction",
+        "durable execution",
+        "networkconnector",
+        "runtime",
         "runtimealias",
         "function",
-        "function alias",
-        "networkconnector",
-        "webfunction",
-        "microvmimage",
-        "webfunctionrevision",
-        "runtimeversion",
-        "eventsourcemapping",
-        "code signing config",
-        "durable execution",
-        "runtime",
         "webfunctionendpoint",
-        "function version",
-        "capacityprovider"
+        "webfunctionrevision"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -3525,53 +3590,53 @@
     {
       "name": "AWS IoT (iot)",
       "taggable": [
-        "cacert",
-        "package",
-        "jobtemplate",
-        "dimension",
-        "certificateprovider",
-        "dynamicthinggroup",
-        "rolealias",
-        "thinggroup",
+        "scheduledaudit",
         "otaupdate",
-        "billinggroup",
+        "fleetmetric",
+        "certificateprovider",
+        "domainconfiguration",
+        "package",
+        "tunnel",
         "custommetric",
-        "stream",
-        "thingtype",
+        "jobtemplate",
+        "rolealias",
+        "dynamicthinggroup",
+        "rule",
+        "provisioningtemplate",
+        "securityprofile",
+        "billinggroup",
         "command",
         "job",
-        "authorizer",
-        "provisioningtemplate",
-        "tunnel",
-        "fleetmetric",
-        "securityprofile",
-        "packageversion",
-        "scheduledaudit",
-        "domainconfiguration",
-        "mitigationaction",
         "policy",
-        "rule"
+        "stream",
+        "thinggroup",
+        "mitigationaction",
+        "authorizer",
+        "thingtype",
+        "dimension",
+        "packageversion",
+        "cacert"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "cert",
-        "index",
-        "client",
-        "topic",
-        "destination",
         "topicfilter",
-        "thing"
+        "cert",
+        "destination",
+        "topic",
+        "thing",
+        "index",
+        "client"
       ]
     },
     {
       "name": "AWS Organizations (organizations)",
       "taggable": [
-        "root",
         "organizationalunit",
-        "policy",
-        "resourcepolicy",
         "account",
-        "responsibilitytransfer"
+        "policy",
+        "responsibilitytransfer",
+        "root",
+        "resourcepolicy"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -3605,8 +3670,8 @@
     {
       "name": "AWS Resource Access Manager (RAM) (ram)",
       "taggable": [
-        "customer-managed-permission",
-        "resource-share"
+        "resource-share",
+        "customer-managed-permission"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -3628,10 +3693,67 @@
       ]
     },
     {
+      "name": "AWS Partner Central (partnercentral)",
+      "taggable": [
+        "channelhandshake",
+        "revenueattribution",
+        "datasubscription",
+        "partner",
+        "relationship",
+        "campaign",
+        "programmanagementaccount",
+        "customeraccount",
+        "resource-snapshot-job",
+        "opportunity",
+        "benefitapplication",
+        "businessplan",
+        "channelcontract",
+        "marketplacerevenueshare"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "benefit",
+        "opportunityfromengagementtask",
+        "engagement",
+        "solution",
+        "benefitallocation",
+        "engagement-invitation",
+        "resourcesnapshot",
+        "engagementgroup",
+        "engagement-from-opportunity-task",
+        "engagement-by-accepting-invitation-task",
+        "connectioninvitation",
+        "opportunitybulkjob",
+        "connectionpreferences",
+        "prospectingfromengagementtask",
+        "dataset",
+        "dashboard",
+        "socialconnection",
+        "customeraccountbulkjob",
+        "connection"
+      ]
+    },
+    {
+      "name": "AWS Resilience Hub (resiliencehub)",
+      "taggable": [
+        "recommendation-template",
+        "service",
+        "resiliency-policy",
+        "system",
+        "policy",
+        "app-assessment",
+        "application"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "test-template"
+      ]
+    },
+    {
       "name": "AWS Shield (shield)",
       "taggable": [
-        "protection-group",
-        "protection"
+        "protection",
+        "protection-group"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -3649,104 +3771,30 @@
       ]
     },
     {
-      "name": "AWS Resilience Hub (resiliencehub)",
-      "taggable": [
-        "app-assessment",
-        "resiliency-policy",
-        "application",
-        "system",
-        "policy",
-        "recommendation-template",
-        "service"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "test-template"
-      ]
-    },
-    {
-      "name": "AWS Partner Central (partnercentral)",
-      "taggable": [
-        "businessplan",
-        "programmanagementaccount",
-        "channelcontract",
-        "relationship",
-        "revenueattribution",
-        "resource-snapshot-job",
-        "benefitapplication",
-        "datasubscription",
-        "channelhandshake",
-        "customeraccount",
-        "marketplacerevenueshare",
-        "campaign",
-        "opportunity",
-        "partner"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "dataset",
-        "connectioninvitation",
-        "benefitallocation",
-        "connectionpreferences",
-        "engagement-from-opportunity-task",
-        "opportunityfromengagementtask",
-        "engagement-invitation",
-        "benefit",
-        "engagementgroup",
-        "dashboard",
-        "customeraccountbulkjob",
-        "socialconnection",
-        "solution",
-        "prospectingfromengagementtask",
-        "engagement",
-        "engagement-by-accepting-invitation-task",
-        "opportunitybulkjob",
-        "connection",
-        "resourcesnapshot"
-      ]
-    },
-    {
       "name": "AWS Security Hub (securityhub)",
       "taggable": [
-        "hub",
-        "automation-rule",
-        "aggregatorv2",
-        "hubv2",
-        "configuration-policy",
-        "connectorv2",
         "connector",
-        "automation-rulev2"
+        "hub",
+        "hubv2",
+        "automation-rulev2",
+        "connectorv2",
+        "configuration-policy",
+        "automation-rule",
+        "aggregatorv2"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "finding-aggregator",
-        "product"
-      ]
-    },
-    {
-      "name": "AWS Step Functions (states)",
-      "taggable": [
-        "statemachinealias",
-        "statemachine",
-        "statemachineversion",
-        "activity",
-        "execution"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "express",
-        "maprun",
-        "labelled execution",
-        "labelled express"
+        "product",
+        "finding-aggregator"
       ]
     },
     {
       "name": "AWS Supply Chain (scn)",
       "taggable": [
         "dataset",
-        "namespace",
+        "data-integration-flow",
         "instance",
-        "data-integration-flow"
+        "namespace"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -3754,16 +3802,33 @@
       ]
     },
     {
-      "name": "AWS Systems Manager Incident Manager Contacts (ssm-contacts)",
+      "name": "AWS Step Functions (states)",
       "taggable": [
-        "rotation",
-        "contact"
+        "statemachineversion",
+        "activity",
+        "statemachinealias",
+        "execution",
+        "statemachine"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "engagement",
+        "labelled execution",
+        "labelled express",
+        "express",
+        "maprun"
+      ]
+    },
+    {
+      "name": "AWS Systems Manager Incident Manager Contacts (ssm-contacts)",
+      "taggable": [
+        "contact",
+        "rotation"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
         "contactchannel",
-        "page"
+        "page",
+        "engagement"
       ]
     },
     {
@@ -3783,11 +3848,42 @@
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "eventrule",
         "managednotificationconfiguration",
+        "eventrule",
         "notificationevent",
         "managednotificationchildevent",
         "managednotificationevent"
+      ]
+    },
+    {
+      "name": "AWS WAF (waf)",
+      "taggable": [
+        "ratebasedrule",
+        "rulegroup",
+        "rule",
+        "webacl"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "ipset",
+        "regexpatternset",
+        "sqlinjectionmatchset",
+        "xssmatchset",
+        "regexmatchset",
+        "sizeconstraintset",
+        "bytematchset",
+        "geomatchset"
+      ]
+    },
+    {
+      "name": "AWS Billing And Cost Management Data Exports (bcm-data-exports)",
+      "taggable": [
+        "billingview",
+        "export"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "table"
       ]
     },
     {
@@ -3801,108 +3897,77 @@
       ]
     },
     {
-      "name": "AWS WAF (waf)",
-      "taggable": [
-        "ratebasedrule",
-        "webacl",
-        "rulegroup",
-        "rule"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "sqlinjectionmatchset",
-        "regexmatchset",
-        "geomatchset",
-        "xssmatchset",
-        "ipset",
-        "regexpatternset",
-        "sizeconstraintset",
-        "bytematchset"
-      ]
-    },
-    {
-      "name": "AWS Billing And Cost Management Data Exports (bcm-data-exports)",
-      "taggable": [
-        "export",
-        "billingview"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "table"
-      ]
-    },
-    {
       "name": "AWS WAF Regional (waf-regional)",
       "taggable": [
         "ratebasedrule",
-        "webacl",
         "rulegroup",
-        "rule"
+        "rule",
+        "webacl"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "sqlinjectionmatchset",
-        "regexmatchset",
-        "geomatchset",
-        "xssmatchset",
         "ipset",
-        "regexpatternset",
+        "geomatchset",
         "loadbalancer/app/",
+        "regexpatternset",
+        "sqlinjectionmatchset",
+        "xssmatchset",
         "sizeconstraintset",
-        "bytematchset"
+        "bytematchset",
+        "regexmatchset"
+      ]
+    },
+    {
+      "name": "AWS Systems Manager (ssm)",
+      "taggable": [
+        "instance",
+        "parameter",
+        "windowtarget",
+        "automation-execution",
+        "maintenancewindow",
+        "patchbaseline",
+        "task",
+        "managed-instance",
+        "opsitem",
+        "cloud-connector",
+        "association",
+        "document",
+        "windowtask",
+        "opsmetadata"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "resourcedatasync",
+        "opsitemgroup",
+        "session",
+        "managed-instance-inventory",
+        "servicesetting",
+        "bucket",
+        "automation-definition",
+        "iam-role"
       ]
     },
     {
       "name": "AWS WAF V2 (wafv2)",
       "taggable": [
         "ipset",
-        "regexpatternset",
         "rulegroup",
+        "regexpatternset",
         "webacl"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "amplify-app",
-        "agentcore-gateway",
-        "amplifygen3-app",
-        "managedruleset",
-        "verified-access-instance",
-        "userpool",
-        "appsync",
-        "apprunner",
-        "loadbalancer/app/",
         "elb-proxy",
+        "apprunner",
+        "agentcore-gateway",
+        "loadbalancer/app/",
+        "managedruleset",
+        "userpool",
+        "verified-access-instance",
+        "amplifygen3-app",
+        "amplify-app",
+        "appsync",
         "apigateway"
-      ]
-    },
-    {
-      "name": "AWS Systems Manager (ssm)",
-      "taggable": [
-        "automation-execution",
-        "cloud-connector",
-        "opsmetadata",
-        "patchbaseline",
-        "association",
-        "opsitem",
-        "task",
-        "windowtarget",
-        "windowtask",
-        "maintenancewindow",
-        "instance",
-        "managed-instance",
-        "parameter",
-        "document"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "session",
-        "managed-instance-inventory",
-        "iam-role",
-        "opsitemgroup",
-        "automation-definition",
-        "servicesetting",
-        "bucket",
-        "resourcedatasync"
       ]
     },
     {
@@ -3927,34 +3992,34 @@
       ]
     },
     {
+      "name": "Alexa for Business (a4b)",
+      "taggable": [
+        "room",
+        "device",
+        "user"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "gateway",
+        "profile",
+        "addressbook",
+        "gatewaygroup",
+        "networkprofile",
+        "conferenceprovider",
+        "schedule",
+        "contact",
+        "skillgroup"
+      ]
+    },
+    {
       "name": "Amazon AppFlow (appflow)",
       "taggable": [
-        "flow",
-        "connector"
+        "connector",
+        "flow"
       ],
       "conditionally_taggable": [],
       "untaggable": [
         "connectorprofile"
-      ]
-    },
-    {
-      "name": "Alexa for Business (a4b)",
-      "taggable": [
-        "user",
-        "room",
-        "device"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "contact",
-        "profile",
-        "networkprofile",
-        "gateway",
-        "addressbook",
-        "conferenceprovider",
-        "skillgroup",
-        "gatewaygroup",
-        "schedule"
       ]
     },
     {
@@ -3970,77 +4035,77 @@
       ]
     },
     {
+      "name": "Amazon API Gateway Management (apigateway)",
+      "taggable": [
+        "template",
+        "privatebasepathmappings",
+        "privatedomainname",
+        "integration",
+        "domainnameaccessassociations",
+        "documentationversions",
+        "apikeys",
+        "method",
+        "documentationversion",
+        "clientcertificates",
+        "apikey",
+        "model",
+        "deployments",
+        "sdk",
+        "stages",
+        "resources",
+        "stage",
+        "usageplankeys",
+        "authorizers",
+        "restapi",
+        "usageplans",
+        "vpclinks",
+        "methodresponse",
+        "integrationresponse",
+        "vpclink",
+        "deployment",
+        "basepathmapping",
+        "usageplankey",
+        "usageplan",
+        "requestvalidator",
+        "resource",
+        "restapis",
+        "domainnames",
+        "clientcertificate",
+        "documentationparts",
+        "requestvalidators",
+        "gatewayresponse",
+        "privatebasepathmapping",
+        "documentationpart",
+        "domainname",
+        "authorizer",
+        "models",
+        "basepathmappings",
+        "gatewayresponses"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "account",
+        "tags",
+        "domainnameaccessassociation"
+      ]
+    },
+    {
       "name": "Amazon Cloud Directory (clouddirectory)",
       "taggable": [
         "directory"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "publishedschema",
+        "appliedschema",
         "developmentschema",
-        "appliedschema"
-      ]
-    },
-    {
-      "name": "Amazon API Gateway Management (apigateway)",
-      "taggable": [
-        "domainnameaccessassociations",
-        "integration",
-        "privatedomainname",
-        "sdk",
-        "documentationversions",
-        "restapi",
-        "usageplan",
-        "basepathmapping",
-        "documentationversion",
-        "privatebasepathmappings",
-        "authorizers",
-        "gatewayresponses",
-        "apikeys",
-        "resources",
-        "authorizer",
-        "vpclinks",
-        "usageplans",
-        "integrationresponse",
-        "model",
-        "stage",
-        "clientcertificate",
-        "privatebasepathmapping",
-        "method",
-        "requestvalidators",
-        "resource",
-        "stages",
-        "template",
-        "apikey",
-        "documentationparts",
-        "usageplankeys",
-        "models",
-        "usageplankey",
-        "vpclink",
-        "deployment",
-        "methodresponse",
-        "domainname",
-        "clientcertificates",
-        "deployments",
-        "domainnames",
-        "gatewayresponse",
-        "basepathmappings",
-        "documentationpart",
-        "requestvalidator",
-        "restapis"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "tags",
-        "account",
-        "domainnameaccessassociation"
+        "publishedschema"
       ]
     },
     {
       "name": "Amazon CloudWatch Internet Monitor (internetmonitor)",
       "taggable": [
-        "healthevent",
-        "monitor"
+        "monitor",
+        "healthevent"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -4050,40 +4115,13 @@
     {
       "name": "Amazon CodeCatalyst (codecatalyst)",
       "taggable": [
-        "connections",
-        "identity-center-applications"
+        "identity-center-applications",
+        "connections"
       ],
       "conditionally_taggable": [],
       "untaggable": [
         "project",
         "space"
-      ]
-    },
-    {
-      "name": "Amazon CloudFront (cloudfront)",
-      "taggable": [
-        "function",
-        "trust-store",
-        "distribution-tenant",
-        "streaming-distribution",
-        "anycast-ip-list",
-        "key-value-store",
-        "connection-group",
-        "vpcorigin",
-        "distribution",
-        "connection-function"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "cache-policy",
-        "realtime-log-config",
-        "continuous-deployment-policy",
-        "origin-access-control",
-        "response-headers-policy",
-        "field-level-encryption-profile",
-        "origin-access-identity",
-        "origin-request-policy",
-        "field-level-encryption-config"
       ]
     },
     {
@@ -4097,63 +4135,90 @@
       ]
     },
     {
-      "name": "Amazon Bedrock Agentcore (bedrock-agentcore)",
+      "name": "Amazon CloudFront (cloudfront)",
       "taggable": [
-        "consent-portal",
-        "dataset",
-        "recommendation",
-        "code-interpreter-custom",
-        "paymentcredentialprovider",
-        "apikeycredentialprovider",
-        "oauth2credentialprovider",
-        "harness-endpoint",
-        "ab-test",
-        "runtime-endpoint",
-        "online-evaluation-config",
-        "evaluator",
-        "workload-identity-directory",
-        "configuration-bundle",
-        "memory",
-        "browser-profile",
-        "capacity-provider",
-        "browser-custom",
-        "policy-engine",
-        "workload-identity",
-        "gateway",
-        "harness",
-        "payment-manager",
-        "runtime",
-        "token-vault",
-        "batch-evaluate"
+        "distribution-tenant",
+        "distribution",
+        "key-value-store",
+        "connection-function",
+        "anycast-ip-list",
+        "streaming-distribution",
+        "connection-group",
+        "trust-store",
+        "function",
+        "vpcorigin"
       ],
       "conditionally_taggable": [],
       "untaggable": [
+        "response-headers-policy",
+        "continuous-deployment-policy",
+        "cache-policy",
+        "origin-access-control",
+        "origin-access-identity",
+        "field-level-encryption-config",
+        "realtime-log-config",
+        "field-level-encryption-profile",
+        "origin-request-policy"
+      ]
+    },
+    {
+      "name": "Amazon Bedrock Agentcore (bedrock-agentcore)",
+      "taggable": [
+        "harness-endpoint",
+        "capacity-provider",
+        "gateway",
+        "memory",
+        "token-vault",
+        "consent-portal",
+        "configuration-bundle",
+        "apikeycredentialprovider",
+        "workload-identity",
+        "batch-evaluate",
+        "runtime",
+        "evaluator",
+        "dataset",
+        "harness",
+        "recommendation",
+        "workload-identity-directory",
+        "browser-custom",
+        "payment-manager",
+        "paymentcredentialprovider",
+        "code-interpreter-custom",
+        "oauth2credentialprovider",
+        "policy-engine",
+        "browser-profile",
+        "ab-test",
+        "runtime-endpoint",
+        "online-evaluation-config"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "registry-record",
+        "policy",
+        "agent-insight-store",
+        "web-answer",
+        "code-interpreter",
         "registry",
         "policy-generation",
         "browser",
-        "web-search",
-        "registry-record",
-        "web-answer",
-        "policy",
-        "agent-insight-store",
-        "code-interpreter"
+        "web-search"
       ]
     },
     {
       "name": "Amazon Chime (chime)",
       "taggable": [
-        "app-instance",
-        "voice-connector",
-        "meeting",
-        "voice-profile-domain",
         "channel-flow",
+        "meeting",
+        "channel",
+        "media-pipeline",
+        "app-instance",
+        "sip-media-application",
+        "media-pipeline-kinesis-video-stream-pool",
+        "voice-profile-domain",
+        "voice-connector",
         "media-insights-pipeline-configuration",
         "app-instance-bot",
-        "media-pipeline",
-        "sip-media-application",
-        "channel",
-        "app-instance-user",
-        "media-pipeline-kinesis-video-stream-pool"
+        "app-instance-user"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -4173,61 +4238,60 @@
     {
       "name": "Amazon Bedrock (bedrock)",
       "taggable": [
-        "model-copy-job",
-        "model-invocation-job",
-        "prompt-router",
-        "automated-reasoning-policy-version",
-        "custom-model-deployment",
-        "model-customization-job",
-        "advanced-prompt-optimization-job",
-        "imported-model",
-        "model-import-job",
-        "prompt-version",
-        "data-automation-invocation-job",
         "data-automation-library",
-        "flow",
-        "session",
-        "agent-alias",
-        "automated-reasoning-policy",
-        "custom-model",
-        "guardrail",
-        "knowledge-base",
-        "project",
-        "prompt",
-        "model-evaluation-job",
-        "async-invoke",
-        "provisioned-model",
-        "retrieval-instruction",
-        "application-inference-profile",
-        "agent",
-        "evaluation-job",
+        "anthropic-session",
+        "smart-router",
         "blueprint",
+        "anthropic-agent",
+        "retrieval-instruction",
+        "agent-alias",
         "blueprint-optimization-invocation",
+        "knowledge-base",
+        "session",
+        "async-invoke",
+        "flow-alias",
+        "prompt-router",
+        "model-evaluation-job",
+        "advanced-prompt-optimization-job",
+        "model-customization-job",
+        "custom-model-deployment",
+        "imported-model",
+        "project",
+        "anthropic-memory-store",
+        "guardrail",
+        "model-invocation-job",
         "data-automation-library-ingestion-job",
+        "model-import-job",
+        "flow",
+        "provisioned-model",
+        "custom-model",
+        "application-inference-profile",
+        "automated-reasoning-policy-version",
         "data-automation-project",
-        "flow-alias"
+        "agent",
+        "model-copy-job",
+        "prompt",
+        "evaluation-job",
+        "data-automation-invocation-job",
+        "automated-reasoning-policy",
+        "prompt-version"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "bedrock-marketplace-model-endpoint",
-        "foundation-model",
         "data-automation-profile",
-        "guardrail-profile",
+        "system-tool",
+        "inference-profile",
+        "agentcore-gateway",
+        "s3-object",
         "default-prompt-router",
         "flow-execution",
-        "inference-profile",
+        "agentcore-runtime",
+        "foundation-model",
+        "anthropic-self-hosted",
         "trusted-access-program",
-        "system-tool"
-      ]
-    },
-    {
-      "name": "Amazon Elastic Container Registry Public (ecr-public)",
-      "taggable": [
-        "repository"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "registry"
+        "guardrail-profile",
+        "bedrock-marketplace-model-endpoint",
+        "anthropic-encryption-configuration"
       ]
     },
     {
@@ -4243,56 +4307,68 @@
     {
       "name": "Amazon DynamoDB (dynamodb)",
       "taggable": [
+        "table",
         "index",
-        "stream",
-        "table"
+        "stream"
       ],
       "conditionally_taggable": [],
       "untaggable": [
+        "import",
         "backup",
-        "global-table",
-        "export",
         "bulk-operation",
-        "import"
+        "global-table",
+        "export"
+      ]
+    },
+    {
+      "name": "Amazon Elastic Container Registry Public (ecr-public)",
+      "taggable": [
+        "premium-repository",
+        "repository"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "entitled-repository",
+        "registry"
       ]
     },
     {
       "name": "Amazon EC2 Image Builder (imagebuilder)",
       "taggable": [
-        "image",
+        "distributionconfiguration",
+        "imagepipeline",
         "infrastructureconfiguration",
         "imagerecipe",
-        "imagepipeline",
-        "lifecyclepolicy",
         "component",
+        "lifecyclepolicy",
         "workflow",
-        "distributionconfiguration",
+        "image",
         "containerrecipe",
         "imageversion"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "lifecycleexecution",
-        "allworkflowbuildversions",
         "allcomponentbuildversions",
+        "lifecycleexecution",
         "workflowstepexecution",
+        "allimagebuildversions",
         "workflowexecution",
-        "allimagebuildversions"
+        "allworkflowbuildversions"
       ]
     },
     {
       "name": "Amazon Elastic Kubernetes Service (eks)",
       "taggable": [
-        "cluster",
-        "nodegroup",
-        "podidentityassociation",
-        "fargateprofile",
-        "capability",
-        "access-entry",
         "addon",
+        "cluster",
+        "dashboard",
+        "access-entry",
+        "podidentityassociation",
         "eks-anywhere-subscription",
-        "identityproviderconfig",
-        "dashboard"
+        "nodegroup",
+        "capability",
+        "fargateprofile",
+        "identityproviderconfig"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -4314,25 +4390,25 @@
       "taggable": [
         "rule-on-default-event-bus",
         "event-busv2",
+        "event-bus",
         "rule-on-custom-event-bus",
         "subscriber",
-        "event-bus",
         "event-sourcev2"
       ],
       "conditionally_taggable": [],
       "untaggable": [
+        "stop-instance",
+        "endpoint",
+        "reboot-instance",
+        "replay",
+        "create-snapshot",
+        "key",
+        "api-destination",
         "terminate-instance",
         "event-source",
-        "create-snapshot",
-        "replay",
-        "reboot-instance",
-        "connection",
         "alias",
-        "key",
-        "endpoint",
         "archive",
-        "api-destination",
-        "stop-instance"
+        "connection"
       ]
     },
     {
@@ -4342,27 +4418,27 @@
       "untaggable": [
         "screen-automation",
         "workbook",
-        "screen",
-        "table"
+        "table",
+        "screen"
       ]
     },
     {
       "name": "Amazon Forecast (forecast)",
       "taggable": [
         "dataset",
-        "endpoint",
-        "forecast",
-        "monitor",
-        "predictor",
-        "whatifforecast",
-        "predictorbacktestexportjob",
-        "whatifanalysis",
-        "whatifforecastexport",
-        "forecastexport",
-        "explainability",
+        "datasetimportjob",
         "datasetgroup",
-        "explainabilityexport",
-        "datasetimportjob"
+        "endpoint",
+        "monitor",
+        "predictorbacktestexportjob",
+        "predictor",
+        "whatifforecastexport",
+        "whatifanalysis",
+        "forecastexport",
+        "forecast",
+        "explainability",
+        "whatifforecast",
+        "explainabilityexport"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -4370,12 +4446,65 @@
       ]
     },
     {
+      "name": "Amazon Connect (connect)",
+      "taggable": [
+        "traffic-distribution-group",
+        "hours-of-operation",
+        "user",
+        "agent-status",
+        "application",
+        "data-table",
+        "attached-file",
+        "security-profile",
+        "task-template",
+        "workspace",
+        "qualified-customer-managed-view",
+        "contact-flow-module",
+        "contact-flow",
+        "ai-agent",
+        "contact-evaluation",
+        "evaluation-form",
+        "customer-managed-view",
+        "authentication-profile",
+        "instance",
+        "vocabulary",
+        "metric",
+        "use-case",
+        "integration-association",
+        "email-address",
+        "quick-connect",
+        "wildcard-phone-number",
+        "queue",
+        "rule",
+        "contact",
+        "qualified-metric",
+        "hierarchy-group",
+        "customer-managed-view-version",
+        "routing-profile",
+        "prompt",
+        "extraction-definition",
+        "phone-number",
+        "notification"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "wildcard-legacy-phone-number",
+        "qualified-aws-managed-view",
+        "wildcard-agent-status",
+        "aws-managed-view",
+        "legacy-phone-number",
+        "wildcard-quick-connect",
+        "wildcard-queue",
+        "wildcard-contact-flow"
+      ]
+    },
+    {
       "name": "Amazon Inspector2 (inspector2)",
       "taggable": [
-        "filter",
-        "cis scan configuration",
-        "connector",
         "code security scan configuration",
+        "filter",
+        "connector",
+        "cis scan configuration",
         "code security integration"
       ],
       "conditionally_taggable": [],
@@ -4386,15 +4515,15 @@
     {
       "name": "Amazon GuardDuty (guardduty)",
       "taggable": [
-        "threatintelset",
-        "publishingdestination",
-        "ipset",
-        "customdetectionruleassociation",
-        "trustedentityset",
         "filter",
-        "detector",
+        "ipset",
+        "trustedentityset",
         "malwareprotectionplan",
-        "threatentityset"
+        "threatentityset",
+        "detector",
+        "publishingdestination",
+        "threatintelset",
+        "customdetectionruleassociation"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -4402,86 +4531,33 @@
       ]
     },
     {
-      "name": "Amazon Connect (connect)",
-      "taggable": [
-        "workspace",
-        "notification",
-        "attached-file",
-        "qualified-metric",
-        "instance",
-        "hours-of-operation",
-        "extraction-definition",
-        "traffic-distribution-group",
-        "contact-evaluation",
-        "routing-profile",
-        "evaluation-form",
-        "metric",
-        "security-profile",
-        "agent-status",
-        "ai-agent",
-        "authentication-profile",
-        "use-case",
-        "customer-managed-view",
-        "contact-flow-module",
-        "queue",
-        "contact",
-        "vocabulary",
-        "quick-connect",
-        "qualified-customer-managed-view",
-        "prompt",
-        "phone-number",
-        "task-template",
-        "user",
-        "contact-flow",
-        "email-address",
-        "application",
-        "wildcard-phone-number",
-        "data-table",
-        "hierarchy-group",
-        "customer-managed-view-version",
-        "integration-association",
-        "rule"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "qualified-aws-managed-view",
-        "aws-managed-view",
-        "wildcard-contact-flow",
-        "wildcard-legacy-phone-number",
-        "wildcard-queue",
-        "wildcard-quick-connect",
-        "wildcard-agent-status",
-        "legacy-phone-number"
-      ]
-    },
-    {
       "name": "Amazon Kendra (kendra)",
       "taggable": [
-        "query-suggestions-block-list",
-        "featured-results-set",
-        "index",
-        "faq",
         "data-source",
-        "thesaurus"
+        "index",
+        "thesaurus",
+        "featured-results-set",
+        "query-suggestions-block-list",
+        "faq"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "experience",
-        "access-control-configuration"
+        "access-control-configuration",
+        "experience"
       ]
     },
     {
       "name": "Amazon Lex (lex)",
       "taggable": [
-        "bot alias",
         "channel",
+        "bot alias",
         "bot version",
         "bot"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "slottype version",
-        "intent version"
+        "intent version",
+        "slottype version"
       ]
     },
     {
@@ -4509,57 +4585,57 @@
     {
       "name": "Amazon Lightsail (lightsail)",
       "taggable": [
-        "relationaldatabase",
-        "keypair",
-        "staticip",
-        "domain",
-        "instance",
-        "distribution",
-        "disk",
         "alarm",
         "containerservice",
-        "disksnapshot",
-        "instancesnapshot",
-        "certificate",
+        "keypair",
+        "instance",
+        "disk",
         "loadbalancer",
-        "bucket",
+        "distribution",
         "contactmethod",
-        "relationaldatabasesnapshot"
+        "relationaldatabasesnapshot",
+        "certificate",
+        "domain",
+        "bucket",
+        "instancesnapshot",
+        "staticip",
+        "disksnapshot",
+        "relationaldatabase"
       ],
       "conditionally_taggable": [],
       "untaggable": [
+        "cloudformationstackrecord",
         "loadbalancertlscertificate",
-        "exportsnapshotrecord",
-        "cloudformationstackrecord"
+        "exportsnapshotrecord"
       ]
     },
     {
       "name": "Amazon Managed Streaming for Apache Kafka (kafka)",
       "taggable": [
-        "cluster",
         "replicator",
-        "assessment",
+        "vpc-connection",
         "channel",
-        "vpc-connection"
+        "cluster",
+        "assessment"
       ],
       "conditionally_taggable": [],
       "untaggable": [
         "group",
-        "transactional-id",
-        "topic-reassignment",
         "topic",
-        "configuration"
+        "configuration",
+        "transactional-id",
+        "topic-reassignment"
       ]
     },
     {
       "name": "Amazon MemoryDB (memorydb)",
       "taggable": [
+        "snapshot",
         "cluster",
+        "subnetgroup",
+        "user",
         "acl",
         "multiregioncluster",
-        "user",
-        "snapshot",
-        "subnetgroup",
         "reservednode"
       ],
       "conditionally_taggable": [
@@ -4572,49 +4648,49 @@
     {
       "name": "Amazon One Enterprise (one)",
       "taggable": [
-        "device-instance",
         "site",
+        "device-instance",
         "device-configuration-template"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "configuration",
-        "user"
-      ]
-    },
-    {
-      "name": "Amazon Neptune Analytics (neptune-graph)",
-      "taggable": [
-        "graph",
-        "graph-snapshot"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "export-task",
-        "import-task"
+        "user",
+        "configuration"
       ]
     },
     {
       "name": "Amazon Nimble Studio (nimble)",
       "taggable": [
-        "streaming-session",
-        "streaming-image",
-        "launch-profile",
-        "streaming-session-backup",
         "studio-component",
-        "studio"
+        "streaming-session-backup",
+        "launch-profile",
+        "studio",
+        "streaming-session",
+        "streaming-image"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "eula",
-        "eula-acceptance"
+        "eula-acceptance",
+        "eula"
+      ]
+    },
+    {
+      "name": "Amazon Neptune Analytics (neptune-graph)",
+      "taggable": [
+        "graph-snapshot",
+        "graph"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "import-task",
+        "export-task"
       ]
     },
     {
       "name": "Amazon OpenSearch Ingestion (osis)",
       "taggable": [
-        "pipeline",
-        "pipeline-endpoint"
+        "pipeline-endpoint",
+        "pipeline"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -4625,9 +4701,9 @@
       "name": "Amazon OpenSearch Serverless (aoss)",
       "taggable": [
         "collectiongroup",
+        "ingestionjob",
         "ingestionstream",
-        "collection",
-        "ingestionjob"
+        "collection"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -4637,34 +4713,34 @@
     {
       "name": "Amazon Personalize (personalize)",
       "taggable": [
-        "dataset",
-        "datasetexportjob",
-        "solution",
-        "recommender",
-        "datasetimportjob",
-        "datadeletionjob",
-        "batchsegmentjob",
         "filter",
+        "dataset",
+        "datasetimportjob",
+        "datasetexportjob",
         "datasetgroup",
-        "batchinferencejob",
+        "batchsegmentjob",
+        "eventtracker",
+        "recommender",
+        "solution",
         "campaign",
-        "eventtracker"
+        "batchinferencejob",
+        "datadeletionjob"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "schema",
-        "datainsightsjob",
-        "featuretransformation",
-        "algorithm",
         "metricattribution",
-        "recipe"
+        "recipe",
+        "algorithm",
+        "featuretransformation",
+        "schema",
+        "datainsightsjob"
       ]
     },
     {
       "name": "Amazon Q Business Q Apps (qapps)",
       "taggable": [
-        "qapp",
-        "qapp-session"
+        "qapp-session",
+        "qapp"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -4674,38 +4750,38 @@
     {
       "name": "Amazon Pinpoint (mobiletargeting)",
       "taggable": [
-        "segment",
         "template",
-        "journey",
+        "campaign",
         "app",
-        "campaign"
+        "journey",
+        "segment"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "journeys",
-        "journey-metrics",
-        "campaign-metrics",
-        "export-job",
-        "events",
-        "user",
-        "verify-otp",
-        "messages",
-        "journey-execution-activity-metrics",
-        "application-metrics",
-        "templates",
-        "attribute",
-        "endpoint",
-        "channels",
-        "event-stream",
-        "import-job",
-        "phone-number-validate",
-        "otp",
         "journey-execution-metrics",
-        "apps",
-        "recommender",
+        "endpoint",
+        "channel",
+        "user",
+        "events",
+        "event-stream",
+        "campaign-metrics",
+        "journey-metrics",
+        "verify-otp",
+        "application-metrics",
         "recommenders",
+        "journeys",
+        "otp",
+        "journey-execution-activity-metrics",
+        "import-job",
+        "templates",
+        "export-job",
+        "recommender",
         "reports",
-        "channel"
+        "channels",
+        "attribute",
+        "messages",
+        "phone-number-validate",
+        "apps"
       ]
     },
     {
@@ -4722,15 +4798,15 @@
     {
       "name": "Amazon Q Business (qbusiness)",
       "taggable": [
-        "data-accessor",
-        "index",
-        "integration",
-        "chat-response-configuration",
-        "application",
-        "data-source",
-        "retriever",
         "web-experience",
-        "plugin"
+        "data-source",
+        "chat-response-configuration",
+        "plugin",
+        "integration",
+        "index",
+        "retriever",
+        "data-accessor",
+        "application"
       ],
       "conditionally_taggable": [],
       "untaggable": [
@@ -4740,15 +4816,16 @@
     {
       "name": "Amazon Redshift Serverless (redshift-serverless)",
       "taggable": [
-        "namespace",
-        "recoverypoint",
+        "snapshot",
         "workgroup",
-        "snapshot"
+        "recoverypoint",
+        "expressconfiguration",
+        "namespace"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "endpointaccess",
-        "managed-workgroup"
+        "managed-workgroup",
+        "endpointaccess"
       ]
     },
     {
@@ -4758,22 +4835,22 @@
       ],
       "conditionally_taggable": [],
       "untaggable": [
+        "healthcheck",
+        "cidrcollection",
+        "queryloggingconfig",
+        "trafficpolicyinstance",
         "vpc",
         "hostedzone",
-        "change",
         "trafficpolicy",
-        "delegationset",
-        "trafficpolicyinstance",
-        "queryloggingconfig",
-        "healthcheck",
-        "cidrcollection"
+        "change",
+        "delegationset"
       ]
     },
     {
       "name": "Amazon Route 53 Recovery Controls (route53-recovery-control-config)",
       "taggable": [
-        "cluster",
         "controlpanel",
+        "cluster",
         "safetyrule"
       ],
       "conditionally_taggable": [],
@@ -4782,43 +4859,24 @@
       ]
     },
     {
-      "name": "Amazon Route 53 Resolver (route53resolver)",
-      "taggable": [
-        "resolver-dnssec-config",
-        "firewall-domain-list",
-        "autodefined-rule",
-        "resolver-endpoint",
-        "firewall-rule-group",
-        "resolver-rule",
-        "firewall-config",
-        "outpost-resolver",
-        "resolver-query-log-config",
-        "firewall-rule-group-association"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "resolver-config"
-      ]
-    },
-    {
       "name": "Amazon Redshift (redshift)",
       "taggable": [
-        "redshiftidcapplication",
-        "integration",
-        "securitygroupingress-ec2securitygroup",
-        "snapshotschedule",
-        "securitygroup",
-        "subnetgroup",
-        "securitygroupingress-cidr",
-        "eventsubscription",
-        "hsmconfiguration",
-        "usagelimit",
+        "snapshot",
         "cluster",
+        "securitygroup",
+        "eventsubscription",
+        "hsmclientcertificate",
+        "integration",
+        "usagelimit",
+        "qev2idcapplication",
+        "securitygroupingress-cidr",
+        "subnetgroup",
+        "redshiftidcapplication",
         "snapshotcopygrant",
         "datashare",
-        "hsmclientcertificate",
-        "snapshot",
-        "qev2idcapplication"
+        "snapshotschedule",
+        "securitygroupingress-ec2securitygroup",
+        "hsmconfiguration"
       ],
       "conditionally_taggable": [
         "parametergroup"
@@ -4826,77 +4884,75 @@
       "untaggable": [
         "dbgroup",
         "dbuser",
-        "dbname",
-        "namespace"
+        "namespace",
+        "dbname"
+      ]
+    },
+    {
+      "name": "Amazon Route 53 Resolver (route53resolver)",
+      "taggable": [
+        "resolver-dnssec-config",
+        "firewall-rule-group-association",
+        "firewall-config",
+        "firewall-rule-group",
+        "resolver-query-log-config",
+        "resolver-endpoint",
+        "outpost-resolver",
+        "firewall-domain-list",
+        "autodefined-rule",
+        "resolver-rule"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "resolver-config"
       ]
     },
     {
       "name": "Amazon QuickSight (quicksight)",
       "taggable": [
+        "template",
+        "custompermissions",
+        "user",
+        "namespace",
+        "analysis",
+        "datasource",
+        "vpcconnection",
+        "brand",
+        "accesscontrolapplication",
+        "knowledgebase",
+        "app",
+        "ingestion",
+        "folder",
         "flow",
         "dataset",
-        "dashboardsnapshotjob",
-        "namespace",
-        "template",
-        "topic",
-        "user",
-        "folder",
-        "brand",
-        "dlpsetting",
-        "oauthclientapplication",
-        "custompermissions",
-        "emailcustomizationtemplate",
-        "app",
         "inboundconnector",
-        "knowledgebase",
-        "theme",
-        "ingestion",
-        "dashboard",
-        "accesscontrolapplication",
         "customization",
+        "dashboard",
+        "dashboardsnapshotjob",
+        "topic",
+        "emailcustomizationtemplate",
+        "theme",
         "actionconnector",
-        "analysis",
-        "vpcconnection",
-        "datasource"
+        "dlpsetting",
+        "oauthclientapplication"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "assetbundleexportjob",
-        "group",
         "automationjob",
-        "automationgroup",
+        "group",
+        "assetbundleexportjob",
         "approvalpolicy",
-        "assetbundleimportjob",
-        "refreshschedule",
-        "automation",
-        "extensionaccess",
-        "limitsprofile",
-        "space",
         "assignment",
+        "automation",
+        "agent",
+        "space",
+        "limitsprofile",
         "extension",
+        "extensionaccess",
+        "automationgroup",
+        "assetbundleimportjob",
         "account",
-        "agent"
-      ]
-    },
-    {
-      "name": "Amazon Simple Email Service v2 (ses)",
-      "taggable": [
-        "template",
-        "tenant",
-        "identity",
-        "deliverability-test-report",
-        "mailmanager-archive",
-        "configuration-set",
-        "dedicated-ip-pool",
-        "custom-verification-email-template",
-        "contact-list"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "import-job",
-        "export-job",
-        "reputation-policy",
-        "multi-region-endpoint"
+        "refreshschedule"
       ]
     },
     {
@@ -4907,6 +4963,210 @@
       "conditionally_taggable": [],
       "untaggable": [
         "policy-store-alias"
+      ]
+    },
+    {
+      "name": "Amazon Simple Email Service v2 (ses)",
+      "taggable": [
+        "multi-region-endpoint",
+        "template",
+        "contact-list",
+        "dedicated-ip-pool",
+        "configuration-set",
+        "tenant",
+        "mailmanager-archive",
+        "identity",
+        "deliverability-test-report",
+        "custom-verification-email-template"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "import-job",
+        "export-job",
+        "reputation-policy"
+      ]
+    },
+    {
+      "name": "Amazon RDS (rds)",
+      "taggable": [
+        "cluster-endpoint",
+        "snapshot",
+        "cluster",
+        "cluster-auto-backup",
+        "cev",
+        "shardgrp",
+        "deployment",
+        "target-group",
+        "cluster-group-auto-backup",
+        "es",
+        "branch",
+        "integration",
+        "global-cluster",
+        "cluster-group-snapshot",
+        "proxy",
+        "proxy-endpoint",
+        "ri",
+        "auto-backup",
+        "cluster-snapshot",
+        "tenant-database",
+        "secgrp",
+        "db",
+        "snapshot-tenant-database",
+        "db-capacity-reservation",
+        "cluster-group",
+        "subgrp"
+      ],
+      "conditionally_taggable": [
+        "cluster-pg",
+        "og",
+        "pg"
+      ],
+      "untaggable": [
+        "data-group"
+      ]
+    },
+    {
+      "name": "Amazon EC2 (ec2)",
+      "taggable": [
+        "transit-gateway-policy-table",
+        "route-server-endpoint",
+        "ipam-prefix-list-resolver",
+        "verified-access-policy",
+        "verified-access-instance",
+        "vpc-encryption-control",
+        "network-insights-analysis",
+        "verified-access-endpoint-target",
+        "prefix-list",
+        "declarative-policies-report",
+        "vpn-gateway",
+        "local-gateway-virtual-interface",
+        "fpga-image",
+        "dedicated-host",
+        "local-gateway-route-table-virtual-interface-group-association",
+        "image-usage-report",
+        "vpc-flow-log",
+        "internet-gateway",
+        "spot-fleet-request",
+        "network-acl",
+        "ipam-pool",
+        "secondary-subnet",
+        "vpn-concentrator",
+        "network-interface",
+        "mac-modification-task",
+        "snapshot",
+        "transit-gateway-route-table-announcement",
+        "reserved-instances",
+        "import-snapshot-task",
+        "ipam-policy",
+        "export-image-task",
+        "instance-event-window",
+        "customer-gateway",
+        "traffic-mirror-filter-rule",
+        "client-vpn-endpoint",
+        "volume",
+        "carrier-gateway",
+        "secondary-network",
+        "security-group",
+        "spot-instances-request",
+        "instance-connect-endpoint",
+        "ipam-external-resource-verification-token",
+        "host-reservation",
+        "vpn-connection",
+        "vpc-endpoint",
+        "local-gateway-virtual-interface-group",
+        "transit-gateway-metering-policy",
+        "import-image-task",
+        "transit-gateway-route-table",
+        "subnet-cidr-reservation",
+        "vpc-endpoint-service",
+        "local-gateway-route-table-vpc-association",
+        "replace-root-volume-task",
+        "placement-group",
+        "capacity-reservation-fleet",
+        "transit-gateway-connect-peer",
+        "vpc-endpoint-service-permission",
+        "network-insights-access-scope",
+        "capacity-reservation-cancellation-quote",
+        "local-gateway-route-table",
+        "subnet",
+        "capacity-reservation-modification-quote",
+        "capacity-block",
+        "key-pair",
+        "launch-template",
+        "outpost-lag",
+        "route-server-peer",
+        "transit-gateway-attachment",
+        "secondary-interface",
+        "ipam-prefix-list-resolver-target",
+        "fleet",
+        "ipam",
+        "ipam-resource-discovery",
+        "export-instance-task",
+        "vpc",
+        "vpc-peering-connection",
+        "verified-access-trust-provider",
+        "image",
+        "ipam-scope",
+        "ipam-resource-discovery-association",
+        "transit-gateway-multicast-domain",
+        "egress-only-internet-gateway",
+        "ipam-pool-allocation",
+        "capacity-reservation",
+        "elastic-ip",
+        "instance",
+        "ipv6pool-ec2",
+        "capacity-manager-data-export",
+        "vpc-endpoint-connection",
+        "coip-pool",
+        "traffic-mirror-filter",
+        "traffic-mirror-target",
+        "vpc-block-public-access-exclusion",
+        "application-status-check",
+        "transit-gateway",
+        "security-group-rule",
+        "local-gateway",
+        "route-server",
+        "network-insights-path",
+        "verified-access-group",
+        "route-table",
+        "elastic-gpu",
+        "ipam-internet-registry-association",
+        "network-insights-access-scope-analysis",
+        "natgateway",
+        "ipv4pool-ec2",
+        "dhcp-options",
+        "verified-access-endpoint",
+        "traffic-mirror-session"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "group",
+        "role",
+        "certificate",
+        "elastic-inference",
+        "license-configuration",
+        "vpn-connection-device-type"
+      ]
+    },
+    {
+      "name": "Amazon S3 (s3)",
+      "taggable": [
+        "accesspoint",
+        "accessgrant",
+        "object",
+        "job",
+        "accessgrantsinstance",
+        "storagelensconfiguration",
+        "bucket",
+        "storagelensgroup",
+        "accessgrantslocation",
+        "accesspointobject"
+      ],
+      "conditionally_taggable": [],
+      "untaggable": [
+        "multiregionaccesspointrequestarn",
+        "multiregionaccesspoint",
+        "objectlambdaaccesspoint"
       ]
     },
     {
@@ -4922,27 +5182,6 @@
       ]
     },
     {
-      "name": "Amazon S3 (s3)",
-      "taggable": [
-        "accesspointobject",
-        "accessgrantsinstance",
-        "accesspoint",
-        "accessgrant",
-        "job",
-        "object",
-        "accessgrantslocation",
-        "bucket",
-        "storagelensconfiguration",
-        "storagelensgroup"
-      ],
-      "conditionally_taggable": [],
-      "untaggable": [
-        "multiregionaccesspointrequestarn",
-        "multiregionaccesspoint",
-        "objectlambdaaccesspoint"
-      ]
-    },
-    {
       "name": "Service Quotas (servicequotas)",
       "taggable": [],
       "conditionally_taggable": [],
@@ -4951,212 +5190,113 @@
       ]
     },
     {
-      "name": "Amazon EC2 (ec2)",
+      "name": "Amazon WorkSpaces (workspaces)",
       "taggable": [
-        "elastic-gpu",
-        "ipv4pool-ec2",
-        "volume",
-        "vpc-endpoint-service-permission",
-        "mac-modification-task",
-        "ipam-external-resource-verification-token",
-        "route-table",
-        "transit-gateway-connect-peer",
-        "ipam-internet-registry-association",
-        "ipam-scope",
-        "export-image-task",
-        "fpga-image",
-        "transit-gateway-policy-table",
-        "coip-pool",
-        "network-insights-analysis",
-        "ipam-prefix-list-resolver-target",
-        "egress-only-internet-gateway",
-        "network-interface",
-        "ipv6pool-ec2",
-        "replace-root-volume-task",
-        "instance-connect-endpoint",
-        "traffic-mirror-target",
-        "snapshot",
-        "vpn-concentrator",
-        "placement-group",
-        "security-group-rule",
-        "traffic-mirror-session",
-        "dhcp-options",
-        "ipam-pool-allocation",
-        "elastic-ip",
-        "route-server-peer",
-        "vpc-flow-log",
-        "verified-access-policy",
-        "vpc",
-        "verified-access-trust-provider",
-        "application-status-check",
-        "outpost-lag",
-        "host-reservation",
-        "local-gateway-virtual-interface",
-        "prefix-list",
-        "network-insights-path",
-        "key-pair",
-        "verified-access-instance",
-        "vpn-gateway",
-        "local-gateway-route-table-vpc-association",
-        "route-server",
-        "internet-gateway",
-        "local-gateway-route-table-virtual-interface-group-association",
-        "spot-instances-request",
-        "secondary-interface",
-        "capacity-reservation-cancellation-quote",
-        "image-usage-report",
-        "capacity-manager-data-export",
-        "reserved-instances",
-        "verified-access-endpoint",
-        "client-vpn-endpoint",
-        "ipam-prefix-list-resolver",
-        "local-gateway-virtual-interface-group",
-        "natgateway",
-        "verified-access-endpoint-target",
-        "instance",
-        "vpc-endpoint",
-        "export-instance-task",
-        "ipam-resource-discovery",
-        "vpn-connection",
-        "launch-template",
-        "image",
-        "secondary-network",
-        "transit-gateway-route-table",
-        "fleet",
-        "capacity-reservation",
-        "network-acl",
-        "capacity-reservation-fleet",
-        "subnet",
-        "instance-event-window",
-        "transit-gateway-metering-policy",
-        "vpc-block-public-access-exclusion",
-        "security-group",
-        "transit-gateway-multicast-domain",
-        "transit-gateway-attachment",
-        "import-image-task",
-        "network-insights-access-scope-analysis",
-        "subnet-cidr-reservation",
-        "capacity-block",
-        "vpc-endpoint-service",
-        "customer-gateway",
-        "secondary-subnet",
-        "ipam-policy",
-        "carrier-gateway",
-        "declarative-policies-report",
-        "traffic-mirror-filter-rule",
-        "ipam",
-        "network-insights-access-scope",
-        "vpc-endpoint-connection",
-        "capacity-reservation-modification-quote",
-        "transit-gateway-route-table-announcement",
-        "verified-access-group",
-        "import-snapshot-task",
-        "route-server-endpoint",
-        "local-gateway",
-        "vpc-encryption-control",
-        "local-gateway-route-table",
-        "traffic-mirror-filter",
-        "vpc-peering-connection",
-        "transit-gateway",
-        "spot-fleet-request",
-        "dedicated-host",
-        "ipam-pool",
-        "ipam-resource-discovery-association"
+        "agenticcontext",
+        "workspaceenforcedpolicy",
+        "workspaceid",
+        "certificateid",
+        "workspacespool",
+        "agenticpersonaconfiguration",
+        "agentenforcedpolicy",
+        "workspacebundle",
+        "workspaceipgroup",
+        "workspaceapplication",
+        "directoryid",
+        "connectionalias",
+        "workspaceimage"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "group",
-        "license-configuration",
-        "role",
-        "certificate",
-        "vpn-connection-device-type",
-        "elastic-inference"
+        "account"
       ]
     },
     {
       "name": "Amazon SageMaker (sagemaker)",
       "taggable": [
-        "ai-benchmark-job",
-        "human-task-ui",
-        "ai-recommendation-job",
-        "transform-job",
-        "model-package",
-        "cluster",
-        "user-profile",
-        "training-job",
-        "feature-group",
-        "job",
-        "inference-experiment",
-        "training-plan",
-        "model",
-        "pipeline-execution",
-        "project",
-        "experiment-trial-component",
-        "edge-deployment-plan",
-        "domain",
-        "action",
-        "compute-quota",
-        "processing-job",
-        "extension",
-        "app-image-config",
-        "endpoint",
-        "device",
-        "endpoint-config",
-        "labeling-job",
-        "model-card",
-        "model-card-export-job",
-        "edge-packaging-job",
-        "hub",
-        "device-fleet",
-        "monitoring-schedule",
-        "automl-job",
-        "hub-content",
-        "artifact",
-        "global-inference-gateway",
-        "model-package-group",
-        "experiment-trial",
-        "workforce",
-        "compilation-job",
-        "notebook-instance",
-        "space",
-        "algorithm",
-        "training-session",
-        "data-quality-job-definition",
-        "image",
-        "hyper-parameter-tuning-job",
-        "inference-component",
-        "mlflow-app",
-        "model-quality-job-definition",
-        "code-repository",
-        "partner-app",
-        "cluster-scheduler-config",
-        "inference-router",
-        "inference-recommendations-job",
-        "pipeline",
-        "model-explainability-job-definition",
-        "flow-definition",
-        "model-bias-job-definition",
-        "optimization-job",
-        "context",
-        "workteam",
-        "image-version",
-        "notebook-instance-lifecycle-config",
-        "experiment",
-        "sm-capacity-reservation",
-        "app",
         "reserved-capacity",
-        "studio-lifecycle-config",
+        "workteam",
+        "training-plan",
+        "model-card",
+        "model-quality-job-definition",
+        "leaderboard",
+        "optimization-job",
+        "device",
+        "transform-job",
+        "monitoring-schedule",
+        "app",
+        "hyper-parameter-tuning-job",
+        "global-inference-gateway",
+        "training-session",
+        "job",
+        "automl-job",
+        "notebook-instance-lifecycle-config",
+        "hub-content",
+        "compilation-job",
+        "image-version",
+        "inference-router",
+        "code-repository",
+        "model-package-group",
+        "cluster",
+        "ai-benchmark-job",
+        "experiment-trial-component",
+        "experiment",
+        "compute-quota",
+        "model-monitor-config",
+        "model-explainability-job-definition",
+        "model-bias-job-definition",
+        "edge-deployment-plan",
+        "flow-definition",
+        "ai-recommendation-job",
+        "experiment-trial",
+        "model-card-export-job",
+        "pipeline-execution",
+        "model-package",
+        "labeling-job",
+        "notebook-instance",
+        "pipeline",
+        "edge-packaging-job",
+        "model",
+        "lineage-group",
+        "context",
+        "hub",
+        "workforce",
         "ai-workload-config",
-        "lineage-group"
+        "data-quality-job-definition",
+        "endpoint-config",
+        "extension",
+        "image",
+        "action",
+        "feature-group",
+        "endpoint",
+        "project",
+        "training-job",
+        "studio-lifecycle-config",
+        "mlflow-app",
+        "user-profile",
+        "inference-experiment",
+        "processing-job",
+        "artifact",
+        "domain",
+        "human-task-ui",
+        "inference-recommendations-job",
+        "space",
+        "cluster-scheduler-config",
+        "algorithm",
+        "sm-capacity-reservation",
+        "device-fleet",
+        "partner-app",
+        "app-image-config",
+        "inference-component"
       ],
       "conditionally_taggable": [],
       "untaggable": [
-        "shared-model",
-        "shared-model-event",
-        "sagemaker-catalog",
-        "human-loop",
         "monitoring-schedule-alert",
-        "mlflow-tracking-server"
+        "human-loop",
+        "shared-model-event",
+        "mlflow-tracking-server",
+        "sagemaker-catalog",
+        "shared-model"
       ]
     }
   ]
